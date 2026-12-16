@@ -1,0 +1,9 @@
+ASTRA ns-3 fixed-path calibration
+Traffic: two-rank Chakra all-reduce traces at 64 KiB and 1 MiB, over a fixed three-link Dragonfly path.
+Independent prediction per flow: twice the sum of configured one-way link propagation delays + flow serialization at the path bottleneck. ASTRA's maxRtt log value is checked against the derived round-trip propagation.
+Pass criteria per message size: median absolute error <= 5% for ASTRA's reported analytical baseline and <= 25% for ns-3 FCT.
+
+65,536 byte all-reduce: 16 flows, 3 hops, 340.0 ns round-trip propagation, logged maxRtt=340.0 ns, 9216 Gbps bottleneck; median absolute baseline error=0.03%, median absolute ns-3 FCT error=0.83%, PASS.
+1,048,576 byte all-reduce: 16 flows, 3 hops, 340.0 ns round-trip propagation, logged maxRtt=340.0 ns, 9216 Gbps bottleneck; median absolute baseline error=1.15%, median absolute ns-3 FCT error=4.24%, PASS.
+
+The looser ns-3 FCT tolerance covers packetization and protocol overhead omitted by the analytical estimate. This calibrates the configured packet-network path and timing, not optical loss, wavelength contention, or reconfiguration.

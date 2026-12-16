@@ -1,0 +1,780 @@
+ASTRA-sim + NS3
+There are 128 npus: 8,16,
+[2026-11-19 15:05:19.814] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 15:05:19.818] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 16 index in ring: 0 offset: 8 total nodes in ring: 16
+[2026-11-19 15:05:19.818] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 15:05:19.818] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 16 index in ring: 0 offset: 8 total nodes in ring: 16
+[2026-11-19 15:05:19.818] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 15:05:19.818] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 16 index in ring: 0 offset: 8 total nodes in ring: 16
+[2026-11-19 15:05:19.818] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 15:05:19.818] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 16 index in ring: 0 offset: 8 total nodes in ring: 16
+QP is enabled 
+maxRtt=340 maxBdp=478720
+[2026-11-19 15:07:12.870] [workload] [info] sys[42] finished, 50078799 cycles, exposed communication 10078799 cycles.
+[2026-11-19 15:07:12.870] [statistics] [info] sys[42]. Post statistics processing start.
+[2026-11-19 15:07:12.872] [statistics] [info] sys[42]. Post statistics processing end.
+[2026-11-19 15:07:12.872] [statistics] [info] sys[42], Wall time: 50078799
+[2026-11-19 15:07:12.872] [statistics] [info] sys[42], Comm time: 10078799
+[2026-11-19 15:07:12.872] [statistics] [info] sys[42], GPU time: 40000000
+[2026-11-19 15:07:12.876] [workload] [info] sys[104] finished, 50078802 cycles, exposed communication 10078802 cycles.
+[2026-11-19 15:07:12.876] [statistics] [info] sys[104]. Post statistics processing start.
+[2026-11-19 15:07:12.876] [statistics] [info] sys[104]. Post statistics processing end.
+[2026-11-19 15:07:12.876] [statistics] [info] sys[104], Wall time: 50078802
+[2026-11-19 15:07:12.876] [statistics] [info] sys[104], Comm time: 10078802
+[2026-11-19 15:07:12.876] [statistics] [info] sys[104], GPU time: 40000000
+[2026-11-19 15:07:12.957] [workload] [info] sys[106] finished, 50078857 cycles, exposed communication 10078857 cycles.
+[2026-11-19 15:07:12.957] [statistics] [info] sys[106]. Post statistics processing start.
+[2026-11-19 15:07:12.957] [statistics] [info] sys[106]. Post statistics processing end.
+[2026-11-19 15:07:12.957] [statistics] [info] sys[106], Wall time: 50078857
+[2026-11-19 15:07:12.957] [statistics] [info] sys[106], Comm time: 10078857
+[2026-11-19 15:07:12.957] [statistics] [info] sys[106], GPU time: 40000000
+[2026-11-19 15:07:12.963] [workload] [info] sys[34] finished, 50078861 cycles, exposed communication 78861 cycles.
+[2026-11-19 15:07:12.963] [statistics] [info] sys[34]. Post statistics processing start.
+[2026-11-19 15:07:12.963] [statistics] [info] sys[34]. Post statistics processing end.
+[2026-11-19 15:07:12.963] [statistics] [info] sys[34], Wall time: 50078861
+[2026-11-19 15:07:12.963] [statistics] [info] sys[34], Comm time: 78861
+[2026-11-19 15:07:12.963] [statistics] [info] sys[34], GPU time: 50000000
+[2026-11-19 15:07:12.967] [workload] [info] sys[38] finished, 50078864 cycles, exposed communication 10078864 cycles.
+[2026-11-19 15:07:12.967] [statistics] [info] sys[38]. Post statistics processing start.
+[2026-11-19 15:07:12.968] [statistics] [info] sys[38]. Post statistics processing end.
+[2026-11-19 15:07:12.968] [statistics] [info] sys[38], Wall time: 50078864
+[2026-11-19 15:07:12.968] [statistics] [info] sys[38], Comm time: 10078864
+[2026-11-19 15:07:12.968] [statistics] [info] sys[38], GPU time: 40000000
+[2026-11-19 15:07:13.054] [workload] [info] sys[58] finished, 50078924 cycles, exposed communication 10078924 cycles.
+[2026-11-19 15:07:13.054] [statistics] [info] sys[58]. Post statistics processing start.
+[2026-11-19 15:07:13.054] [statistics] [info] sys[58]. Post statistics processing end.
+[2026-11-19 15:07:13.054] [statistics] [info] sys[58], Wall time: 50078924
+[2026-11-19 15:07:13.054] [statistics] [info] sys[58], Comm time: 10078924
+[2026-11-19 15:07:13.054] [statistics] [info] sys[58], GPU time: 40000000
+[2026-11-19 15:07:13.060] [workload] [info] sys[107] finished, 50078928 cycles, exposed communication 10078928 cycles.
+[2026-11-19 15:07:13.060] [statistics] [info] sys[107]. Post statistics processing start.
+[2026-11-19 15:07:13.060] [statistics] [info] sys[107]. Post statistics processing end.
+[2026-11-19 15:07:13.060] [statistics] [info] sys[107], Wall time: 50078928
+[2026-11-19 15:07:13.060] [statistics] [info] sys[107], Comm time: 10078928
+[2026-11-19 15:07:13.060] [statistics] [info] sys[107], GPU time: 40000000
+[2026-11-19 15:07:13.063] [workload] [info] sys[96] finished, 50078930 cycles, exposed communication 10078930 cycles.
+[2026-11-19 15:07:13.063] [statistics] [info] sys[96]. Post statistics processing start.
+[2026-11-19 15:07:13.063] [statistics] [info] sys[96]. Post statistics processing end.
+[2026-11-19 15:07:13.063] [statistics] [info] sys[96], Wall time: 50078930
+[2026-11-19 15:07:13.063] [statistics] [info] sys[96], Comm time: 10078930
+[2026-11-19 15:07:13.063] [statistics] [info] sys[96], GPU time: 40000000
+[2026-11-19 15:07:13.072] [workload] [info] sys[100] finished, 50078937 cycles, exposed communication 10078937 cycles.
+[2026-11-19 15:07:13.072] [statistics] [info] sys[100]. Post statistics processing start.
+[2026-11-19 15:07:13.072] [statistics] [info] sys[100]. Post statistics processing end.
+[2026-11-19 15:07:13.072] [statistics] [info] sys[100], Wall time: 50078937
+[2026-11-19 15:07:13.072] [statistics] [info] sys[100], Comm time: 10078937
+[2026-11-19 15:07:13.072] [statistics] [info] sys[100], GPU time: 40000000
+[2026-11-19 15:07:13.089] [workload] [info] sys[46] finished, 50078949 cycles, exposed communication 10078949 cycles.
+[2026-11-19 15:07:13.089] [statistics] [info] sys[46]. Post statistics processing start.
+[2026-11-19 15:07:13.089] [statistics] [info] sys[46]. Post statistics processing end.
+[2026-11-19 15:07:13.089] [statistics] [info] sys[46], Wall time: 50078949
+[2026-11-19 15:07:13.089] [statistics] [info] sys[46], Comm time: 10078949
+[2026-11-19 15:07:13.089] [statistics] [info] sys[46], GPU time: 40000000
+[2026-11-19 15:07:13.108] [workload] [info] sys[50] finished, 50078963 cycles, exposed communication 10078963 cycles.
+[2026-11-19 15:07:13.108] [statistics] [info] sys[50]. Post statistics processing start.
+[2026-11-19 15:07:13.108] [statistics] [info] sys[50]. Post statistics processing end.
+[2026-11-19 15:07:13.108] [statistics] [info] sys[50], Wall time: 50078963
+[2026-11-19 15:07:13.108] [statistics] [info] sys[50], Comm time: 10078963
+[2026-11-19 15:07:13.108] [statistics] [info] sys[50], GPU time: 40000000
+[2026-11-19 15:07:13.171] [workload] [info] sys[2] finished, 50079010 cycles, exposed communication 10079010 cycles.
+[2026-11-19 15:07:13.171] [statistics] [info] sys[2]. Post statistics processing start.
+[2026-11-19 15:07:13.171] [statistics] [info] sys[2]. Post statistics processing end.
+[2026-11-19 15:07:13.171] [statistics] [info] sys[2], Wall time: 50079010
+[2026-11-19 15:07:13.171] [statistics] [info] sys[2], Comm time: 10079010
+[2026-11-19 15:07:13.171] [statistics] [info] sys[2], GPU time: 40000000
+[2026-11-19 15:07:13.215] [workload] [info] sys[105] finished, 50079044 cycles, exposed communication 10079044 cycles.
+[2026-11-19 15:07:13.215] [statistics] [info] sys[105]. Post statistics processing start.
+[2026-11-19 15:07:13.215] [statistics] [info] sys[105]. Post statistics processing end.
+[2026-11-19 15:07:13.215] [statistics] [info] sys[105], Wall time: 50079044
+[2026-11-19 15:07:13.215] [statistics] [info] sys[105], Comm time: 10079044
+[2026-11-19 15:07:13.215] [statistics] [info] sys[105], GPU time: 40000000
+[2026-11-19 15:07:13.233] [workload] [info] sys[72] finished, 50079056 cycles, exposed communication 10079056 cycles.
+[2026-11-19 15:07:13.233] [statistics] [info] sys[72]. Post statistics processing start.
+[2026-11-19 15:07:13.233] [statistics] [info] sys[72]. Post statistics processing end.
+[2026-11-19 15:07:13.233] [statistics] [info] sys[72], Wall time: 50079056
+[2026-11-19 15:07:13.233] [statistics] [info] sys[72], Comm time: 10079056
+[2026-11-19 15:07:13.233] [statistics] [info] sys[72], GPU time: 40000000
+[2026-11-19 15:07:13.238] [workload] [info] sys[54] finished, 50079060 cycles, exposed communication 10079060 cycles.
+[2026-11-19 15:07:13.238] [statistics] [info] sys[54]. Post statistics processing start.
+[2026-11-19 15:07:13.238] [statistics] [info] sys[54]. Post statistics processing end.
+[2026-11-19 15:07:13.238] [statistics] [info] sys[54], Wall time: 50079060
+[2026-11-19 15:07:13.238] [statistics] [info] sys[54], Comm time: 10079060
+[2026-11-19 15:07:13.238] [statistics] [info] sys[54], GPU time: 40000000
+[2026-11-19 15:07:13.241] [workload] [info] sys[120] finished, 50079062 cycles, exposed communication 79062 cycles.
+[2026-11-19 15:07:13.241] [statistics] [info] sys[120]. Post statistics processing start.
+[2026-11-19 15:07:13.241] [statistics] [info] sys[120]. Post statistics processing end.
+[2026-11-19 15:07:13.241] [statistics] [info] sys[120], Wall time: 50079062
+[2026-11-19 15:07:13.241] [statistics] [info] sys[120], Comm time: 79062
+[2026-11-19 15:07:13.241] [statistics] [info] sys[120], GPU time: 50000000
+[2026-11-19 15:07:13.242] [workload] [info] sys[108] finished, 50079063 cycles, exposed communication 10079063 cycles.
+[2026-11-19 15:07:13.242] [statistics] [info] sys[108]. Post statistics processing start.
+[2026-11-19 15:07:13.242] [statistics] [info] sys[108]. Post statistics processing end.
+[2026-11-19 15:07:13.242] [statistics] [info] sys[108], Wall time: 50079063
+[2026-11-19 15:07:13.242] [statistics] [info] sys[108], Comm time: 10079063
+[2026-11-19 15:07:13.242] [statistics] [info] sys[108], GPU time: 40000000
+[2026-11-19 15:07:13.255] [workload] [info] sys[110] finished, 50079073 cycles, exposed communication 79073 cycles.
+[2026-11-19 15:07:13.255] [statistics] [info] sys[110]. Post statistics processing start.
+[2026-11-19 15:07:13.255] [statistics] [info] sys[110]. Post statistics processing end.
+[2026-11-19 15:07:13.255] [statistics] [info] sys[110], Wall time: 50079073
+[2026-11-19 15:07:13.255] [statistics] [info] sys[110], Comm time: 79073
+[2026-11-19 15:07:13.255] [statistics] [info] sys[110], GPU time: 50000000
+[2026-11-19 15:07:13.281] [workload] [info] sys[48] finished, 50079094 cycles, exposed communication 10079094 cycles.
+[2026-11-19 15:07:13.281] [statistics] [info] sys[48]. Post statistics processing start.
+[2026-11-19 15:07:13.281] [statistics] [info] sys[48]. Post statistics processing end.
+[2026-11-19 15:07:13.281] [statistics] [info] sys[48], Wall time: 50079094
+[2026-11-19 15:07:13.281] [statistics] [info] sys[48], Comm time: 10079094
+[2026-11-19 15:07:13.281] [statistics] [info] sys[48], GPU time: 40000000
+[2026-11-19 15:07:13.288] [workload] [info] sys[62] finished, 50079100 cycles, exposed communication 10079100 cycles.
+[2026-11-19 15:07:13.288] [statistics] [info] sys[62]. Post statistics processing start.
+[2026-11-19 15:07:13.288] [statistics] [info] sys[62]. Post statistics processing end.
+[2026-11-19 15:07:13.288] [statistics] [info] sys[62], Wall time: 50079100
+[2026-11-19 15:07:13.288] [statistics] [info] sys[62], Comm time: 10079100
+[2026-11-19 15:07:13.288] [statistics] [info] sys[62], GPU time: 40000000
+[2026-11-19 15:07:13.302] [workload] [info] sys[98] finished, 50079111 cycles, exposed communication 10079111 cycles.
+[2026-11-19 15:07:13.302] [statistics] [info] sys[98]. Post statistics processing start.
+[2026-11-19 15:07:13.302] [statistics] [info] sys[98]. Post statistics processing end.
+[2026-11-19 15:07:13.302] [statistics] [info] sys[98], Wall time: 50079111
+[2026-11-19 15:07:13.302] [statistics] [info] sys[98], Comm time: 10079111
+[2026-11-19 15:07:13.302] [statistics] [info] sys[98], GPU time: 40000000
+[2026-11-19 15:07:13.313] [workload] [info] sys[112] finished, 50079120 cycles, exposed communication 10079120 cycles.
+[2026-11-19 15:07:13.313] [statistics] [info] sys[112]. Post statistics processing start.
+[2026-11-19 15:07:13.313] [statistics] [info] sys[112]. Post statistics processing end.
+[2026-11-19 15:07:13.313] [statistics] [info] sys[112], Wall time: 50079120
+[2026-11-19 15:07:13.313] [statistics] [info] sys[112], Comm time: 10079120
+[2026-11-19 15:07:13.313] [statistics] [info] sys[112], GPU time: 40000000
+[2026-11-19 15:07:13.341] [workload] [info] sys[44] finished, 50079142 cycles, exposed communication 79142 cycles.
+[2026-11-19 15:07:13.341] [statistics] [info] sys[44]. Post statistics processing start.
+[2026-11-19 15:07:13.341] [statistics] [info] sys[44]. Post statistics processing end.
+[2026-11-19 15:07:13.341] [statistics] [info] sys[44], Wall time: 50079142
+[2026-11-19 15:07:13.341] [statistics] [info] sys[44], Comm time: 79142
+[2026-11-19 15:07:13.341] [statistics] [info] sys[44], GPU time: 50000000
+[2026-11-19 15:07:13.364] [workload] [info] sys[122] finished, 50079160 cycles, exposed communication 10079160 cycles.
+[2026-11-19 15:07:13.364] [statistics] [info] sys[122]. Post statistics processing start.
+[2026-11-19 15:07:13.364] [statistics] [info] sys[122]. Post statistics processing end.
+[2026-11-19 15:07:13.364] [statistics] [info] sys[122], Wall time: 50079160
+[2026-11-19 15:07:13.364] [statistics] [info] sys[122], Comm time: 10079160
+[2026-11-19 15:07:13.364] [statistics] [info] sys[122], GPU time: 40000000
+[2026-11-19 15:07:13.378] [workload] [info] sys[8] finished, 50079171 cycles, exposed communication 10079171 cycles.
+[2026-11-19 15:07:13.378] [statistics] [info] sys[8]. Post statistics processing start.
+[2026-11-19 15:07:13.378] [statistics] [info] sys[8]. Post statistics processing end.
+[2026-11-19 15:07:13.378] [statistics] [info] sys[8], Wall time: 50079171
+[2026-11-19 15:07:13.378] [statistics] [info] sys[8], Comm time: 10079171
+[2026-11-19 15:07:13.378] [statistics] [info] sys[8], GPU time: 40000000
+[2026-11-19 15:07:13.392] [workload] [info] sys[10] finished, 50079182 cycles, exposed communication 10079182 cycles.
+[2026-11-19 15:07:13.392] [statistics] [info] sys[10]. Post statistics processing start.
+[2026-11-19 15:07:13.392] [statistics] [info] sys[10]. Post statistics processing end.
+[2026-11-19 15:07:13.392] [statistics] [info] sys[10], Wall time: 50079182
+[2026-11-19 15:07:13.392] [statistics] [info] sys[10], Comm time: 10079182
+[2026-11-19 15:07:13.392] [statistics] [info] sys[10], GPU time: 40000000
+[2026-11-19 15:07:13.399] [workload] [info] sys[64] finished, 50079188 cycles, exposed communication 10079188 cycles.
+[2026-11-19 15:07:13.399] [statistics] [info] sys[64]. Post statistics processing start.
+[2026-11-19 15:07:13.399] [statistics] [info] sys[64]. Post statistics processing end.
+[2026-11-19 15:07:13.399] [statistics] [info] sys[64], Wall time: 50079188
+[2026-11-19 15:07:13.399] [statistics] [info] sys[64], Comm time: 10079188
+[2026-11-19 15:07:13.399] [statistics] [info] sys[64], GPU time: 40000000
+[2026-11-19 15:07:13.402] [workload] [info] sys[40] finished, 50079190 cycles, exposed communication 10079190 cycles.
+[2026-11-19 15:07:13.402] [statistics] [info] sys[40]. Post statistics processing start.
+[2026-11-19 15:07:13.402] [statistics] [info] sys[40]. Post statistics processing end.
+[2026-11-19 15:07:13.402] [statistics] [info] sys[40], Wall time: 50079190
+[2026-11-19 15:07:13.402] [statistics] [info] sys[40], Comm time: 10079190
+[2026-11-19 15:07:13.402] [statistics] [info] sys[40], GPU time: 40000000
+[2026-11-19 15:07:13.405] [workload] [info] sys[73] finished, 50079192 cycles, exposed communication 10079192 cycles.
+[2026-11-19 15:07:13.405] [statistics] [info] sys[73]. Post statistics processing start.
+[2026-11-19 15:07:13.405] [statistics] [info] sys[73]. Post statistics processing end.
+[2026-11-19 15:07:13.405] [statistics] [info] sys[73], Wall time: 50079192
+[2026-11-19 15:07:13.405] [statistics] [info] sys[73], Comm time: 10079192
+[2026-11-19 15:07:13.405] [statistics] [info] sys[73], GPU time: 40000000
+[2026-11-19 15:07:13.406] [workload] [info] sys[6] finished, 50079193 cycles, exposed communication 79193 cycles.
+[2026-11-19 15:07:13.406] [statistics] [info] sys[6]. Post statistics processing start.
+[2026-11-19 15:07:13.406] [statistics] [info] sys[6]. Post statistics processing end.
+[2026-11-19 15:07:13.406] [statistics] [info] sys[6], Wall time: 50079193
+[2026-11-19 15:07:13.406] [statistics] [info] sys[6], Comm time: 79193
+[2026-11-19 15:07:13.406] [statistics] [info] sys[6], GPU time: 50000000
+[2026-11-19 15:07:13.418] [workload] [info] sys[111] finished, 50079203 cycles, exposed communication 10079203 cycles.
+[2026-11-19 15:07:13.418] [statistics] [info] sys[111]. Post statistics processing start.
+[2026-11-19 15:07:13.418] [statistics] [info] sys[111]. Post statistics processing end.
+[2026-11-19 15:07:13.418] [statistics] [info] sys[111], Wall time: 50079203
+[2026-11-19 15:07:13.418] [statistics] [info] sys[111], Comm time: 10079203
+[2026-11-19 15:07:13.418] [statistics] [info] sys[111], GPU time: 40000000
+[2026-11-19 15:07:13.436] [workload] [info] sys[0] finished, 50079217 cycles, exposed communication 10079217 cycles.
+[2026-11-19 15:07:13.436] [statistics] [info] sys[0]. Post statistics processing start.
+[2026-11-19 15:07:13.436] [statistics] [info] sys[0]. Post statistics processing end.
+[2026-11-19 15:07:13.436] [statistics] [info] sys[0], Wall time: 50079217
+[2026-11-19 15:07:13.436] [statistics] [info] sys[0], Comm time: 10079217
+[2026-11-19 15:07:13.436] [statistics] [info] sys[0], GPU time: 40000000
+[2026-11-19 15:07:13.439] [workload] [info] sys[74] finished, 50079220 cycles, exposed communication 10079220 cycles.
+[2026-11-19 15:07:13.439] [statistics] [info] sys[74]. Post statistics processing start.
+[2026-11-19 15:07:13.439] [statistics] [info] sys[74]. Post statistics processing end.
+[2026-11-19 15:07:13.439] [statistics] [info] sys[74], Wall time: 50079220
+[2026-11-19 15:07:13.439] [statistics] [info] sys[74], Comm time: 10079220
+[2026-11-19 15:07:13.439] [statistics] [info] sys[74], GPU time: 40000000
+[2026-11-19 15:07:13.456] [workload] [info] sys[68] finished, 50079233 cycles, exposed communication 10079233 cycles.
+[2026-11-19 15:07:13.456] [statistics] [info] sys[68]. Post statistics processing start.
+[2026-11-19 15:07:13.456] [statistics] [info] sys[68]. Post statistics processing end.
+[2026-11-19 15:07:13.456] [statistics] [info] sys[68], Wall time: 50079233
+[2026-11-19 15:07:13.456] [statistics] [info] sys[68], Comm time: 10079233
+[2026-11-19 15:07:13.456] [statistics] [info] sys[68], GPU time: 40000000
+[2026-11-19 15:07:13.461] [workload] [info] sys[56] finished, 50079237 cycles, exposed communication 79237 cycles.
+[2026-11-19 15:07:13.461] [statistics] [info] sys[56]. Post statistics processing start.
+[2026-11-19 15:07:13.461] [statistics] [info] sys[56]. Post statistics processing end.
+[2026-11-19 15:07:13.461] [statistics] [info] sys[56], Wall time: 50079237
+[2026-11-19 15:07:13.461] [statistics] [info] sys[56], Comm time: 79237
+[2026-11-19 15:07:13.461] [statistics] [info] sys[56], GPU time: 50000000
+[2026-11-19 15:07:13.463] [workload] [info] sys[60] finished, 50079239 cycles, exposed communication 10079239 cycles.
+[2026-11-19 15:07:13.463] [statistics] [info] sys[60]. Post statistics processing start.
+[2026-11-19 15:07:13.463] [statistics] [info] sys[60]. Post statistics processing end.
+[2026-11-19 15:07:13.463] [statistics] [info] sys[60], Wall time: 50079239
+[2026-11-19 15:07:13.463] [statistics] [info] sys[60], Comm time: 10079239
+[2026-11-19 15:07:13.463] [statistics] [info] sys[60], GPU time: 40000000
+[2026-11-19 15:07:13.492] [workload] [info] sys[116] finished, 50079262 cycles, exposed communication 10079262 cycles.
+[2026-11-19 15:07:13.492] [statistics] [info] sys[116]. Post statistics processing start.
+[2026-11-19 15:07:13.492] [statistics] [info] sys[116]. Post statistics processing end.
+[2026-11-19 15:07:13.492] [statistics] [info] sys[116], Wall time: 50079262
+[2026-11-19 15:07:13.492] [statistics] [info] sys[116], Comm time: 10079262
+[2026-11-19 15:07:13.492] [statistics] [info] sys[116], GPU time: 40000000
+[2026-11-19 15:07:13.498] [workload] [info] sys[76] finished, 50079267 cycles, exposed communication 10079267 cycles.
+[2026-11-19 15:07:13.498] [statistics] [info] sys[76]. Post statistics processing start.
+[2026-11-19 15:07:13.498] [statistics] [info] sys[76]. Post statistics processing end.
+[2026-11-19 15:07:13.498] [statistics] [info] sys[76], Wall time: 50079267
+[2026-11-19 15:07:13.498] [statistics] [info] sys[76], Comm time: 10079267
+[2026-11-19 15:07:13.498] [statistics] [info] sys[76], GPU time: 40000000
+[2026-11-19 15:07:13.505] [workload] [info] sys[26] finished, 50079272 cycles, exposed communication 10079272 cycles.
+[2026-11-19 15:07:13.505] [statistics] [info] sys[26]. Post statistics processing start.
+[2026-11-19 15:07:13.505] [statistics] [info] sys[26]. Post statistics processing end.
+[2026-11-19 15:07:13.505] [statistics] [info] sys[26], Wall time: 50079272
+[2026-11-19 15:07:13.505] [statistics] [info] sys[26], Comm time: 10079272
+[2026-11-19 15:07:13.505] [statistics] [info] sys[26], GPU time: 40000000
+[2026-11-19 15:07:13.519] [workload] [info] sys[32] finished, 50079283 cycles, exposed communication 10079283 cycles.
+[2026-11-19 15:07:13.519] [statistics] [info] sys[32]. Post statistics processing start.
+[2026-11-19 15:07:13.519] [statistics] [info] sys[32]. Post statistics processing end.
+[2026-11-19 15:07:13.519] [statistics] [info] sys[32], Wall time: 50079283
+[2026-11-19 15:07:13.519] [statistics] [info] sys[32], Comm time: 10079283
+[2026-11-19 15:07:13.519] [statistics] [info] sys[32], GPU time: 40000000
+[2026-11-19 15:07:13.522] [workload] [info] sys[14] finished, 50079285 cycles, exposed communication 10079285 cycles.
+[2026-11-19 15:07:13.522] [statistics] [info] sys[14]. Post statistics processing start.
+[2026-11-19 15:07:13.522] [statistics] [info] sys[14]. Post statistics processing end.
+[2026-11-19 15:07:13.522] [statistics] [info] sys[14], Wall time: 50079285
+[2026-11-19 15:07:13.522] [statistics] [info] sys[14], Comm time: 10079285
+[2026-11-19 15:07:13.522] [statistics] [info] sys[14], GPU time: 40000000
+[2026-11-19 15:07:13.540] [workload] [info] sys[12] finished, 50079299 cycles, exposed communication 79299 cycles.
+[2026-11-19 15:07:13.540] [statistics] [info] sys[12]. Post statistics processing start.
+[2026-11-19 15:07:13.540] [statistics] [info] sys[12]. Post statistics processing end.
+[2026-11-19 15:07:13.540] [statistics] [info] sys[12], Wall time: 50079299
+[2026-11-19 15:07:13.540] [statistics] [info] sys[12], Comm time: 79299
+[2026-11-19 15:07:13.540] [statistics] [info] sys[12], GPU time: 50000000
+[2026-11-19 15:07:13.546] [workload] [info] sys[124] finished, 50079304 cycles, exposed communication 10079304 cycles.
+[2026-11-19 15:07:13.546] [statistics] [info] sys[124]. Post statistics processing start.
+[2026-11-19 15:07:13.546] [statistics] [info] sys[124]. Post statistics processing end.
+[2026-11-19 15:07:13.546] [statistics] [info] sys[124], Wall time: 50079304
+[2026-11-19 15:07:13.546] [statistics] [info] sys[124], Comm time: 10079304
+[2026-11-19 15:07:13.546] [statistics] [info] sys[124], GPU time: 40000000
+[2026-11-19 15:07:13.567] [workload] [info] sys[109] finished, 50079321 cycles, exposed communication 10079321 cycles.
+[2026-11-19 15:07:13.567] [statistics] [info] sys[109]. Post statistics processing start.
+[2026-11-19 15:07:13.567] [statistics] [info] sys[109]. Post statistics processing end.
+[2026-11-19 15:07:13.567] [statistics] [info] sys[109], Wall time: 50079321
+[2026-11-19 15:07:13.567] [statistics] [info] sys[109], Comm time: 10079321
+[2026-11-19 15:07:13.567] [statistics] [info] sys[109], GPU time: 40000000
+[2026-11-19 15:07:13.570] [workload] [info] sys[30] finished, 50079323 cycles, exposed communication 10079323 cycles.
+[2026-11-19 15:07:13.570] [statistics] [info] sys[30]. Post statistics processing start.
+[2026-11-19 15:07:13.570] [statistics] [info] sys[30]. Post statistics processing end.
+[2026-11-19 15:07:13.570] [statistics] [info] sys[30], Wall time: 50079323
+[2026-11-19 15:07:13.570] [statistics] [info] sys[30], Comm time: 10079323
+[2026-11-19 15:07:13.570] [statistics] [info] sys[30], GPU time: 40000000
+[2026-11-19 15:07:13.593] [workload] [info] sys[75] finished, 50079342 cycles, exposed communication 10079342 cycles.
+[2026-11-19 15:07:13.593] [statistics] [info] sys[75]. Post statistics processing start.
+[2026-11-19 15:07:13.593] [statistics] [info] sys[75]. Post statistics processing end.
+[2026-11-19 15:07:13.593] [statistics] [info] sys[75], Wall time: 50079342
+[2026-11-19 15:07:13.593] [statistics] [info] sys[75], Comm time: 10079342
+[2026-11-19 15:07:13.593] [statistics] [info] sys[75], GPU time: 40000000
+[2026-11-19 15:07:13.603] [workload] [info] sys[91] finished, 50079350 cycles, exposed communication 10079350 cycles.
+[2026-11-19 15:07:13.603] [statistics] [info] sys[91]. Post statistics processing start.
+[2026-11-19 15:07:13.603] [statistics] [info] sys[91]. Post statistics processing end.
+[2026-11-19 15:07:13.603] [statistics] [info] sys[91], Wall time: 50079350
+[2026-11-19 15:07:13.603] [statistics] [info] sys[91], Comm time: 10079350
+[2026-11-19 15:07:13.603] [statistics] [info] sys[91], GPU time: 40000000
+[2026-11-19 15:07:13.642] [workload] [info] sys[77] finished, 50079383 cycles, exposed communication 10079383 cycles.
+[2026-11-19 15:07:13.642] [statistics] [info] sys[77]. Post statistics processing start.
+[2026-11-19 15:07:13.642] [statistics] [info] sys[77]. Post statistics processing end.
+[2026-11-19 15:07:13.642] [statistics] [info] sys[77], Wall time: 50079383
+[2026-11-19 15:07:13.642] [statistics] [info] sys[77], Comm time: 10079383
+[2026-11-19 15:07:13.642] [statistics] [info] sys[77], GPU time: 40000000
+[2026-11-19 15:07:13.661] [workload] [info] sys[52] finished, 50079398 cycles, exposed communication 10079398 cycles.
+[2026-11-19 15:07:13.661] [statistics] [info] sys[52]. Post statistics processing start.
+[2026-11-19 15:07:13.661] [statistics] [info] sys[52]. Post statistics processing end.
+[2026-11-19 15:07:13.661] [statistics] [info] sys[52], Wall time: 50079398
+[2026-11-19 15:07:13.661] [statistics] [info] sys[52], Comm time: 10079398
+[2026-11-19 15:07:13.661] [statistics] [info] sys[52], GPU time: 40000000
+[2026-11-19 15:07:13.677] [workload] [info] sys[36] finished, 50079412 cycles, exposed communication 10079412 cycles.
+[2026-11-19 15:07:13.677] [statistics] [info] sys[36]. Post statistics processing start.
+[2026-11-19 15:07:13.677] [statistics] [info] sys[36]. Post statistics processing end.
+[2026-11-19 15:07:13.677] [statistics] [info] sys[36], Wall time: 50079412
+[2026-11-19 15:07:13.677] [statistics] [info] sys[36], Comm time: 10079412
+[2026-11-19 15:07:13.677] [statistics] [info] sys[36], GPU time: 40000000
+[2026-11-19 15:07:13.698] [workload] [info] sys[126] finished, 50079430 cycles, exposed communication 10079430 cycles.
+[2026-11-19 15:07:13.698] [statistics] [info] sys[126]. Post statistics processing start.
+[2026-11-19 15:07:13.698] [statistics] [info] sys[126]. Post statistics processing end.
+[2026-11-19 15:07:13.698] [statistics] [info] sys[126], Wall time: 50079430
+[2026-11-19 15:07:13.698] [statistics] [info] sys[126], Comm time: 10079430
+[2026-11-19 15:07:13.698] [statistics] [info] sys[126], GPU time: 40000000
+[2026-11-19 15:07:13.711] [workload] [info] sys[97] finished, 50079441 cycles, exposed communication 10079441 cycles.
+[2026-11-19 15:07:13.711] [statistics] [info] sys[97]. Post statistics processing start.
+[2026-11-19 15:07:13.711] [statistics] [info] sys[97]. Post statistics processing end.
+[2026-11-19 15:07:13.711] [statistics] [info] sys[97], Wall time: 50079441
+[2026-11-19 15:07:13.711] [statistics] [info] sys[97], Comm time: 10079441
+[2026-11-19 15:07:13.711] [statistics] [info] sys[97], GPU time: 40000000
+[2026-11-19 15:07:13.714] [workload] [info] sys[66] finished, 50079443 cycles, exposed communication 10079443 cycles.
+[2026-11-19 15:07:13.714] [statistics] [info] sys[66]. Post statistics processing start.
+[2026-11-19 15:07:13.714] [statistics] [info] sys[66]. Post statistics processing end.
+[2026-11-19 15:07:13.714] [statistics] [info] sys[66], Wall time: 50079443
+[2026-11-19 15:07:13.714] [statistics] [info] sys[66], Comm time: 10079443
+[2026-11-19 15:07:13.714] [statistics] [info] sys[66], GPU time: 40000000
+[2026-11-19 15:07:13.723] [workload] [info] sys[121] finished, 50079451 cycles, exposed communication 10079451 cycles.
+[2026-11-19 15:07:13.723] [statistics] [info] sys[121]. Post statistics processing start.
+[2026-11-19 15:07:13.723] [statistics] [info] sys[121]. Post statistics processing end.
+[2026-11-19 15:07:13.723] [statistics] [info] sys[121], Wall time: 50079451
+[2026-11-19 15:07:13.723] [statistics] [info] sys[121], Comm time: 10079451
+[2026-11-19 15:07:13.723] [statistics] [info] sys[121], GPU time: 40000000
+[2026-11-19 15:07:13.726] [workload] [info] sys[114] finished, 50079453 cycles, exposed communication 79453 cycles.
+[2026-11-19 15:07:13.726] [statistics] [info] sys[114]. Post statistics processing start.
+[2026-11-19 15:07:13.726] [statistics] [info] sys[114]. Post statistics processing end.
+[2026-11-19 15:07:13.726] [statistics] [info] sys[114], Wall time: 50079453
+[2026-11-19 15:07:13.726] [statistics] [info] sys[114], Comm time: 79453
+[2026-11-19 15:07:13.726] [statistics] [info] sys[114], GPU time: 50000000
+[2026-11-19 15:07:13.726] [workload] [info] sys[43] finished, 50079453 cycles, exposed communication 10079453 cycles.
+[2026-11-19 15:07:13.726] [statistics] [info] sys[43]. Post statistics processing start.
+[2026-11-19 15:07:13.726] [statistics] [info] sys[43]. Post statistics processing end.
+[2026-11-19 15:07:13.726] [statistics] [info] sys[43], Wall time: 50079453
+[2026-11-19 15:07:13.726] [statistics] [info] sys[43], Comm time: 10079453
+[2026-11-19 15:07:13.726] [statistics] [info] sys[43], GPU time: 40000000
+[2026-11-19 15:07:13.757] [workload] [info] sys[123] finished, 50079480 cycles, exposed communication 10079480 cycles.
+[2026-11-19 15:07:13.757] [statistics] [info] sys[123]. Post statistics processing start.
+[2026-11-19 15:07:13.757] [statistics] [info] sys[123]. Post statistics processing end.
+[2026-11-19 15:07:13.757] [statistics] [info] sys[123], Wall time: 50079480
+[2026-11-19 15:07:13.757] [statistics] [info] sys[123], Comm time: 10079480
+[2026-11-19 15:07:13.757] [statistics] [info] sys[123], GPU time: 40000000
+[2026-11-19 15:07:13.770] [workload] [info] sys[102] finished, 50079491 cycles, exposed communication 10079491 cycles.
+[2026-11-19 15:07:13.770] [statistics] [info] sys[102]. Post statistics processing start.
+[2026-11-19 15:07:13.770] [statistics] [info] sys[102]. Post statistics processing end.
+[2026-11-19 15:07:13.770] [statistics] [info] sys[102], Wall time: 50079491
+[2026-11-19 15:07:13.770] [statistics] [info] sys[102], Comm time: 10079491
+[2026-11-19 15:07:13.770] [statistics] [info] sys[102], GPU time: 40000000
+[2026-11-19 15:07:13.771] [workload] [info] sys[80] finished, 50079492 cycles, exposed communication 10079492 cycles.
+[2026-11-19 15:07:13.771] [statistics] [info] sys[80]. Post statistics processing start.
+[2026-11-19 15:07:13.771] [statistics] [info] sys[80]. Post statistics processing end.
+[2026-11-19 15:07:13.771] [statistics] [info] sys[80], Wall time: 50079492
+[2026-11-19 15:07:13.771] [statistics] [info] sys[80], Comm time: 10079492
+[2026-11-19 15:07:13.771] [statistics] [info] sys[80], GPU time: 40000000
+[2026-11-19 15:07:13.772] [workload] [info] sys[24] finished, 50079493 cycles, exposed communication 10079493 cycles.
+[2026-11-19 15:07:13.772] [statistics] [info] sys[24]. Post statistics processing start.
+[2026-11-19 15:07:13.772] [statistics] [info] sys[24]. Post statistics processing end.
+[2026-11-19 15:07:13.772] [statistics] [info] sys[24], Wall time: 50079493
+[2026-11-19 15:07:13.772] [statistics] [info] sys[24], Comm time: 10079493
+[2026-11-19 15:07:13.772] [statistics] [info] sys[24], GPU time: 40000000
+[2026-11-19 15:07:13.780] [workload] [info] sys[59] finished, 50079500 cycles, exposed communication 10079500 cycles.
+[2026-11-19 15:07:13.780] [statistics] [info] sys[59]. Post statistics processing start.
+[2026-11-19 15:07:13.780] [statistics] [info] sys[59]. Post statistics processing end.
+[2026-11-19 15:07:13.780] [statistics] [info] sys[59], Wall time: 50079500
+[2026-11-19 15:07:13.780] [statistics] [info] sys[59], Comm time: 10079500
+[2026-11-19 15:07:13.780] [statistics] [info] sys[59], GPU time: 40000000
+[2026-11-19 15:07:13.796] [workload] [info] sys[78] finished, 50079515 cycles, exposed communication 79515 cycles.
+[2026-11-19 15:07:13.796] [statistics] [info] sys[78]. Post statistics processing start.
+[2026-11-19 15:07:13.796] [statistics] [info] sys[78]. Post statistics processing end.
+[2026-11-19 15:07:13.796] [statistics] [info] sys[78], Wall time: 50079515
+[2026-11-19 15:07:13.796] [statistics] [info] sys[78], Comm time: 79515
+[2026-11-19 15:07:13.796] [statistics] [info] sys[78], GPU time: 50000000
+[2026-11-19 15:07:13.797] [workload] [info] sys[47] finished, 50079516 cycles, exposed communication 10079516 cycles.
+[2026-11-19 15:07:13.797] [statistics] [info] sys[47]. Post statistics processing start.
+[2026-11-19 15:07:13.797] [statistics] [info] sys[47]. Post statistics processing end.
+[2026-11-19 15:07:13.797] [statistics] [info] sys[47], Wall time: 50079516
+[2026-11-19 15:07:13.797] [statistics] [info] sys[47], Comm time: 10079516
+[2026-11-19 15:07:13.797] [statistics] [info] sys[47], GPU time: 40000000
+[2026-11-19 15:07:13.806] [workload] [info] sys[63] finished, 50079525 cycles, exposed communication 10079525 cycles.
+[2026-11-19 15:07:13.806] [statistics] [info] sys[63]. Post statistics processing start.
+[2026-11-19 15:07:13.806] [statistics] [info] sys[63]. Post statistics processing end.
+[2026-11-19 15:07:13.806] [statistics] [info] sys[63], Wall time: 50079525
+[2026-11-19 15:07:13.806] [statistics] [info] sys[63], Comm time: 10079525
+[2026-11-19 15:07:13.806] [statistics] [info] sys[63], GPU time: 40000000
+[2026-11-19 15:07:13.811] [workload] [info] sys[31] finished, 50079529 cycles, exposed communication 10079529 cycles.
+[2026-11-19 15:07:13.811] [statistics] [info] sys[31]. Post statistics processing start.
+[2026-11-19 15:07:13.811] [statistics] [info] sys[31]. Post statistics processing end.
+[2026-11-19 15:07:13.811] [statistics] [info] sys[31], Wall time: 50079529
+[2026-11-19 15:07:13.811] [statistics] [info] sys[31], Comm time: 10079529
+[2026-11-19 15:07:13.811] [statistics] [info] sys[31], GPU time: 40000000
+[2026-11-19 15:07:13.817] [workload] [info] sys[28] finished, 50079535 cycles, exposed communication 79535 cycles.
+[2026-11-19 15:07:13.817] [statistics] [info] sys[28]. Post statistics processing start.
+[2026-11-19 15:07:13.817] [statistics] [info] sys[28]. Post statistics processing end.
+[2026-11-19 15:07:13.817] [statistics] [info] sys[28], Wall time: 50079535
+[2026-11-19 15:07:13.817] [statistics] [info] sys[28], Comm time: 79535
+[2026-11-19 15:07:13.817] [statistics] [info] sys[28], GPU time: 50000000
+[2026-11-19 15:07:13.824] [workload] [info] sys[82] finished, 50079542 cycles, exposed communication 10079542 cycles.
+[2026-11-19 15:07:13.824] [statistics] [info] sys[82]. Post statistics processing start.
+[2026-11-19 15:07:13.824] [statistics] [info] sys[82]. Post statistics processing end.
+[2026-11-19 15:07:13.824] [statistics] [info] sys[82], Wall time: 50079542
+[2026-11-19 15:07:13.824] [statistics] [info] sys[82], Comm time: 10079542
+[2026-11-19 15:07:13.824] [statistics] [info] sys[82], GPU time: 40000000
+[2026-11-19 15:07:13.824] [workload] [info] sys[89] finished, 50079542 cycles, exposed communication 10079542 cycles.
+[2026-11-19 15:07:13.824] [statistics] [info] sys[89]. Post statistics processing start.
+[2026-11-19 15:07:13.824] [statistics] [info] sys[89]. Post statistics processing end.
+[2026-11-19 15:07:13.824] [statistics] [info] sys[89], Wall time: 50079542
+[2026-11-19 15:07:13.824] [statistics] [info] sys[89], Comm time: 10079542
+[2026-11-19 15:07:13.824] [statistics] [info] sys[89], GPU time: 40000000
+[2026-11-19 15:07:13.828] [workload] [info] sys[51] finished, 50079545 cycles, exposed communication 10079545 cycles.
+[2026-11-19 15:07:13.828] [statistics] [info] sys[51]. Post statistics processing start.
+[2026-11-19 15:07:13.828] [statistics] [info] sys[51]. Post statistics processing end.
+[2026-11-19 15:07:13.828] [statistics] [info] sys[51], Wall time: 50079545
+[2026-11-19 15:07:13.828] [statistics] [info] sys[51], Comm time: 10079545
+[2026-11-19 15:07:13.828] [statistics] [info] sys[51], GPU time: 40000000
+[2026-11-19 15:07:13.892] [workload] [info] sys[84] finished, 50079611 cycles, exposed communication 10079611 cycles.
+[2026-11-19 15:07:13.892] [statistics] [info] sys[84]. Post statistics processing start.
+[2026-11-19 15:07:13.892] [statistics] [info] sys[84]. Post statistics processing end.
+[2026-11-19 15:07:13.892] [statistics] [info] sys[84], Wall time: 50079611
+[2026-11-19 15:07:13.892] [statistics] [info] sys[84], Comm time: 10079611
+[2026-11-19 15:07:13.892] [statistics] [info] sys[84], GPU time: 40000000
+[2026-11-19 15:07:13.893] [workload] [info] sys[35] finished, 50079612 cycles, exposed communication 10079612 cycles.
+[2026-11-19 15:07:13.893] [statistics] [info] sys[35]. Post statistics processing start.
+[2026-11-19 15:07:13.893] [statistics] [info] sys[35]. Post statistics processing end.
+[2026-11-19 15:07:13.893] [statistics] [info] sys[35], Wall time: 50079612
+[2026-11-19 15:07:13.893] [statistics] [info] sys[35], Comm time: 10079612
+[2026-11-19 15:07:13.893] [statistics] [info] sys[35], GPU time: 40000000
+[2026-11-19 15:07:13.908] [workload] [info] sys[90] finished, 50079628 cycles, exposed communication 10079628 cycles.
+[2026-11-19 15:07:13.908] [statistics] [info] sys[90]. Post statistics processing start.
+[2026-11-19 15:07:13.908] [statistics] [info] sys[90]. Post statistics processing end.
+[2026-11-19 15:07:13.908] [statistics] [info] sys[90], Wall time: 50079628
+[2026-11-19 15:07:13.908] [statistics] [info] sys[90], Comm time: 10079628
+[2026-11-19 15:07:13.908] [statistics] [info] sys[90], GPU time: 40000000
+[2026-11-19 15:07:13.919] [workload] [info] sys[3] finished, 50079640 cycles, exposed communication 10079640 cycles.
+[2026-11-19 15:07:13.919] [statistics] [info] sys[3]. Post statistics processing start.
+[2026-11-19 15:07:13.919] [statistics] [info] sys[3]. Post statistics processing end.
+[2026-11-19 15:07:13.919] [statistics] [info] sys[3], Wall time: 50079640
+[2026-11-19 15:07:13.919] [statistics] [info] sys[3], Comm time: 10079640
+[2026-11-19 15:07:13.919] [statistics] [info] sys[3], GPU time: 40000000
+[2026-11-19 15:07:13.930] [workload] [info] sys[4] finished, 50079652 cycles, exposed communication 10079652 cycles.
+[2026-11-19 15:07:13.930] [statistics] [info] sys[4]. Post statistics processing start.
+[2026-11-19 15:07:13.930] [statistics] [info] sys[4]. Post statistics processing end.
+[2026-11-19 15:07:13.930] [statistics] [info] sys[4], Wall time: 50079652
+[2026-11-19 15:07:13.930] [statistics] [info] sys[4], Comm time: 10079652
+[2026-11-19 15:07:13.930] [statistics] [info] sys[4], GPU time: 40000000
+[2026-11-19 15:07:13.930] [workload] [info] sys[11] finished, 50079652 cycles, exposed communication 10079652 cycles.
+[2026-11-19 15:07:13.930] [statistics] [info] sys[11]. Post statistics processing start.
+[2026-11-19 15:07:13.930] [statistics] [info] sys[11]. Post statistics processing end.
+[2026-11-19 15:07:13.930] [statistics] [info] sys[11], Wall time: 50079652
+[2026-11-19 15:07:13.930] [statistics] [info] sys[11], Comm time: 10079652
+[2026-11-19 15:07:13.930] [statistics] [info] sys[11], GPU time: 40000000
+[2026-11-19 15:07:13.936] [workload] [info] sys[49] finished, 50079659 cycles, exposed communication 79659 cycles.
+[2026-11-19 15:07:13.936] [statistics] [info] sys[49]. Post statistics processing start.
+[2026-11-19 15:07:13.936] [statistics] [info] sys[49]. Post statistics processing end.
+[2026-11-19 15:07:13.936] [statistics] [info] sys[49], Wall time: 50079659
+[2026-11-19 15:07:13.936] [statistics] [info] sys[49], Comm time: 79659
+[2026-11-19 15:07:13.936] [statistics] [info] sys[49], GPU time: 50000000
+[2026-11-19 15:07:13.950] [workload] [info] sys[39] finished, 50079675 cycles, exposed communication 10079675 cycles.
+[2026-11-19 15:07:13.950] [statistics] [info] sys[39]. Post statistics processing start.
+[2026-11-19 15:07:13.950] [statistics] [info] sys[39]. Post statistics processing end.
+[2026-11-19 15:07:13.950] [statistics] [info] sys[39], Wall time: 50079675
+[2026-11-19 15:07:13.950] [statistics] [info] sys[39], Comm time: 10079675
+[2026-11-19 15:07:13.950] [statistics] [info] sys[39], GPU time: 40000000
+[2026-11-19 15:07:13.951] [workload] [info] sys[99] finished, 50079676 cycles, exposed communication 10079676 cycles.
+[2026-11-19 15:07:13.951] [statistics] [info] sys[99]. Post statistics processing start.
+[2026-11-19 15:07:13.951] [statistics] [info] sys[99]. Post statistics processing end.
+[2026-11-19 15:07:13.951] [statistics] [info] sys[99], Wall time: 50079676
+[2026-11-19 15:07:13.951] [statistics] [info] sys[99], Comm time: 10079676
+[2026-11-19 15:07:13.951] [statistics] [info] sys[99], GPU time: 40000000
+[2026-11-19 15:07:13.955] [workload] [info] sys[27] finished, 50079681 cycles, exposed communication 10079681 cycles.
+[2026-11-19 15:07:13.955] [statistics] [info] sys[27]. Post statistics processing start.
+[2026-11-19 15:07:13.955] [statistics] [info] sys[27]. Post statistics processing end.
+[2026-11-19 15:07:13.955] [statistics] [info] sys[27], Wall time: 50079681
+[2026-11-19 15:07:13.955] [statistics] [info] sys[27], Comm time: 10079681
+[2026-11-19 15:07:13.955] [statistics] [info] sys[27], GPU time: 40000000
+[2026-11-19 15:07:13.968] [workload] [info] sys[125] finished, 50079697 cycles, exposed communication 10079697 cycles.
+[2026-11-19 15:07:13.968] [statistics] [info] sys[125]. Post statistics processing start.
+[2026-11-19 15:07:13.968] [statistics] [info] sys[125]. Post statistics processing end.
+[2026-11-19 15:07:13.968] [statistics] [info] sys[125], Wall time: 50079697
+[2026-11-19 15:07:13.968] [statistics] [info] sys[125], Comm time: 10079697
+[2026-11-19 15:07:13.968] [statistics] [info] sys[125], GPU time: 40000000
+[2026-11-19 15:07:13.971] [workload] [info] sys[65] finished, 50079701 cycles, exposed communication 10079701 cycles.
+[2026-11-19 15:07:13.971] [statistics] [info] sys[65]. Post statistics processing start.
+[2026-11-19 15:07:13.971] [statistics] [info] sys[65]. Post statistics processing end.
+[2026-11-19 15:07:13.971] [statistics] [info] sys[65], Wall time: 50079701
+[2026-11-19 15:07:13.971] [statistics] [info] sys[65], Comm time: 10079701
+[2026-11-19 15:07:13.971] [statistics] [info] sys[65], GPU time: 40000000
+[2026-11-19 15:07:13.976] [workload] [info] sys[45] finished, 50079707 cycles, exposed communication 10079707 cycles.
+[2026-11-19 15:07:13.976] [statistics] [info] sys[45]. Post statistics processing start.
+[2026-11-19 15:07:13.976] [statistics] [info] sys[45]. Post statistics processing end.
+[2026-11-19 15:07:13.976] [statistics] [info] sys[45], Wall time: 50079707
+[2026-11-19 15:07:13.976] [statistics] [info] sys[45], Comm time: 10079707
+[2026-11-19 15:07:13.976] [statistics] [info] sys[45], GPU time: 40000000
+[2026-11-19 15:07:13.979] [workload] [info] sys[113] finished, 50079711 cycles, exposed communication 10079711 cycles.
+[2026-11-19 15:07:13.979] [statistics] [info] sys[113]. Post statistics processing start.
+[2026-11-19 15:07:13.979] [statistics] [info] sys[113]. Post statistics processing end.
+[2026-11-19 15:07:13.979] [statistics] [info] sys[113], Wall time: 50079711
+[2026-11-19 15:07:13.979] [statistics] [info] sys[113], Comm time: 10079711
+[2026-11-19 15:07:13.979] [statistics] [info] sys[113], GPU time: 40000000
+[2026-11-19 15:07:13.995] [workload] [info] sys[9] finished, 50079736 cycles, exposed communication 10079736 cycles.
+[2026-11-19 15:07:13.995] [statistics] [info] sys[9]. Post statistics processing start.
+[2026-11-19 15:07:13.995] [statistics] [info] sys[9]. Post statistics processing end.
+[2026-11-19 15:07:13.995] [statistics] [info] sys[9], Wall time: 50079736
+[2026-11-19 15:07:13.995] [statistics] [info] sys[9], Comm time: 10079736
+[2026-11-19 15:07:13.995] [statistics] [info] sys[9], GPU time: 40000000
+[2026-11-19 15:07:14.000] [workload] [info] sys[81] finished, 50079744 cycles, exposed communication 10079744 cycles.
+[2026-11-19 15:07:14.000] [statistics] [info] sys[81]. Post statistics processing start.
+[2026-11-19 15:07:14.000] [statistics] [info] sys[81]. Post statistics processing end.
+[2026-11-19 15:07:14.000] [statistics] [info] sys[81], Wall time: 50079744
+[2026-11-19 15:07:14.000] [statistics] [info] sys[81], Comm time: 10079744
+[2026-11-19 15:07:14.000] [statistics] [info] sys[81], GPU time: 40000000
+[2026-11-19 15:07:14.004] [workload] [info] sys[79] finished, 50079750 cycles, exposed communication 10079750 cycles.
+[2026-11-19 15:07:14.004] [statistics] [info] sys[79]. Post statistics processing start.
+[2026-11-19 15:07:14.004] [statistics] [info] sys[79]. Post statistics processing end.
+[2026-11-19 15:07:14.004] [statistics] [info] sys[79], Wall time: 50079750
+[2026-11-19 15:07:14.004] [statistics] [info] sys[79], Comm time: 10079750
+[2026-11-19 15:07:14.004] [statistics] [info] sys[79], GPU time: 40000000
+[2026-11-19 15:07:14.005] [workload] [info] sys[93] finished, 50079752 cycles, exposed communication 10079752 cycles.
+[2026-11-19 15:07:14.005] [statistics] [info] sys[93]. Post statistics processing start.
+[2026-11-19 15:07:14.005] [statistics] [info] sys[93]. Post statistics processing end.
+[2026-11-19 15:07:14.005] [statistics] [info] sys[93], Wall time: 50079752
+[2026-11-19 15:07:14.005] [statistics] [info] sys[93], Comm time: 10079752
+[2026-11-19 15:07:14.005] [statistics] [info] sys[93], GPU time: 40000000
+[2026-11-19 15:07:14.006] [workload] [info] sys[101] finished, 50079754 cycles, exposed communication 79754 cycles.
+[2026-11-19 15:07:14.006] [statistics] [info] sys[101]. Post statistics processing start.
+[2026-11-19 15:07:14.006] [statistics] [info] sys[101]. Post statistics processing end.
+[2026-11-19 15:07:14.006] [statistics] [info] sys[101], Wall time: 50079754
+[2026-11-19 15:07:14.006] [statistics] [info] sys[101], Comm time: 79754
+[2026-11-19 15:07:14.006] [statistics] [info] sys[101], GPU time: 50000000
+[2026-11-19 15:07:14.007] [workload] [info] sys[41] finished, 50079755 cycles, exposed communication 10079755 cycles.
+[2026-11-19 15:07:14.007] [statistics] [info] sys[41]. Post statistics processing start.
+[2026-11-19 15:07:14.007] [statistics] [info] sys[41]. Post statistics processing end.
+[2026-11-19 15:07:14.007] [statistics] [info] sys[41], Wall time: 50079755
+[2026-11-19 15:07:14.007] [statistics] [info] sys[41], Comm time: 10079755
+[2026-11-19 15:07:14.007] [statistics] [info] sys[41], GPU time: 40000000
+[2026-11-19 15:07:14.011] [workload] [info] sys[29] finished, 50079762 cycles, exposed communication 10079762 cycles.
+[2026-11-19 15:07:14.011] [statistics] [info] sys[29]. Post statistics processing start.
+[2026-11-19 15:07:14.011] [statistics] [info] sys[29]. Post statistics processing end.
+[2026-11-19 15:07:14.011] [statistics] [info] sys[29], Wall time: 50079762
+[2026-11-19 15:07:14.011] [statistics] [info] sys[29], Comm time: 10079762
+[2026-11-19 15:07:14.011] [statistics] [info] sys[29], GPU time: 40000000
+[2026-11-19 15:07:14.015] [workload] [info] sys[55] finished, 50079769 cycles, exposed communication 10079769 cycles.
+[2026-11-19 15:07:14.015] [statistics] [info] sys[55]. Post statistics processing start.
+[2026-11-19 15:07:14.015] [statistics] [info] sys[55]. Post statistics processing end.
+[2026-11-19 15:07:14.015] [statistics] [info] sys[55], Wall time: 50079769
+[2026-11-19 15:07:14.015] [statistics] [info] sys[55], Comm time: 10079769
+[2026-11-19 15:07:14.015] [statistics] [info] sys[55], GPU time: 40000000
+[2026-11-19 15:07:14.019] [workload] [info] sys[95] finished, 50079777 cycles, exposed communication 10079777 cycles.
+[2026-11-19 15:07:14.019] [statistics] [info] sys[95]. Post statistics processing start.
+[2026-11-19 15:07:14.019] [statistics] [info] sys[95]. Post statistics processing end.
+[2026-11-19 15:07:14.019] [statistics] [info] sys[95], Wall time: 50079777
+[2026-11-19 15:07:14.019] [statistics] [info] sys[95], Comm time: 10079777
+[2026-11-19 15:07:14.019] [statistics] [info] sys[95], GPU time: 40000000
+[2026-11-19 15:07:14.022] [workload] [info] sys[1] finished, 50079782 cycles, exposed communication 10079782 cycles.
+[2026-11-19 15:07:14.022] [statistics] [info] sys[1]. Post statistics processing start.
+[2026-11-19 15:07:14.022] [statistics] [info] sys[1]. Post statistics processing end.
+[2026-11-19 15:07:14.022] [statistics] [info] sys[1], Wall time: 50079782
+[2026-11-19 15:07:14.022] [statistics] [info] sys[1], Comm time: 10079782
+[2026-11-19 15:07:14.022] [statistics] [info] sys[1], GPU time: 40000000
+[2026-11-19 15:07:14.024] [workload] [info] sys[70] finished, 50079787 cycles, exposed communication 10079787 cycles.
+[2026-11-19 15:07:14.024] [statistics] [info] sys[70]. Post statistics processing start.
+[2026-11-19 15:07:14.024] [statistics] [info] sys[70]. Post statistics processing end.
+[2026-11-19 15:07:14.024] [statistics] [info] sys[70], Wall time: 50079787
+[2026-11-19 15:07:14.024] [statistics] [info] sys[70], Comm time: 10079787
+[2026-11-19 15:07:14.024] [statistics] [info] sys[70], GPU time: 40000000
+[2026-11-19 15:07:14.032] [workload] [info] sys[57] finished, 50079802 cycles, exposed communication 10079802 cycles.
+[2026-11-19 15:07:14.032] [statistics] [info] sys[57]. Post statistics processing start.
+[2026-11-19 15:07:14.032] [statistics] [info] sys[57]. Post statistics processing end.
+[2026-11-19 15:07:14.032] [statistics] [info] sys[57], Wall time: 50079802
+[2026-11-19 15:07:14.032] [statistics] [info] sys[57], Comm time: 10079802
+[2026-11-19 15:07:14.032] [statistics] [info] sys[57], GPU time: 40000000
+[2026-11-19 15:07:14.033] [workload] [info] sys[61] finished, 50079804 cycles, exposed communication 10079804 cycles.
+[2026-11-19 15:07:14.033] [statistics] [info] sys[61]. Post statistics processing start.
+[2026-11-19 15:07:14.033] [statistics] [info] sys[61]. Post statistics processing end.
+[2026-11-19 15:07:14.033] [statistics] [info] sys[61], Wall time: 50079804
+[2026-11-19 15:07:14.033] [statistics] [info] sys[61], Comm time: 10079804
+[2026-11-19 15:07:14.033] [statistics] [info] sys[61], GPU time: 40000000
+[2026-11-19 15:07:14.039] [workload] [info] sys[118] finished, 50079816 cycles, exposed communication 10079816 cycles.
+[2026-11-19 15:07:14.039] [statistics] [info] sys[118]. Post statistics processing start.
+[2026-11-19 15:07:14.039] [statistics] [info] sys[118]. Post statistics processing end.
+[2026-11-19 15:07:14.039] [statistics] [info] sys[118], Wall time: 50079816
+[2026-11-19 15:07:14.039] [statistics] [info] sys[118], Comm time: 10079816
+[2026-11-19 15:07:14.039] [statistics] [info] sys[118], GPU time: 40000000
+[2026-11-19 15:07:14.043] [workload] [info] sys[13] finished, 50079824 cycles, exposed communication 10079824 cycles.
+[2026-11-19 15:07:14.043] [statistics] [info] sys[13]. Post statistics processing start.
+[2026-11-19 15:07:14.043] [statistics] [info] sys[13]. Post statistics processing end.
+[2026-11-19 15:07:14.043] [statistics] [info] sys[13], Wall time: 50079824
+[2026-11-19 15:07:14.043] [statistics] [info] sys[13], Comm time: 10079824
+[2026-11-19 15:07:14.043] [statistics] [info] sys[13], GPU time: 40000000
+[2026-11-19 15:07:14.054] [workload] [info] sys[33] finished, 50079848 cycles, exposed communication 10079848 cycles.
+[2026-11-19 15:07:14.054] [statistics] [info] sys[33]. Post statistics processing start.
+[2026-11-19 15:07:14.054] [statistics] [info] sys[33]. Post statistics processing end.
+[2026-11-19 15:07:14.054] [statistics] [info] sys[33], Wall time: 50079848
+[2026-11-19 15:07:14.054] [statistics] [info] sys[33], Comm time: 10079848
+[2026-11-19 15:07:14.054] [statistics] [info] sys[33], GPU time: 40000000
+[2026-11-19 15:07:14.055] [workload] [info] sys[15] finished, 50079850 cycles, exposed communication 10079850 cycles.
+[2026-11-19 15:07:14.055] [statistics] [info] sys[15]. Post statistics processing start.
+[2026-11-19 15:07:14.055] [statistics] [info] sys[15]. Post statistics processing end.
+[2026-11-19 15:07:14.055] [statistics] [info] sys[15], Wall time: 50079850
+[2026-11-19 15:07:14.055] [statistics] [info] sys[15], Comm time: 10079850
+[2026-11-19 15:07:14.055] [statistics] [info] sys[15], GPU time: 40000000
+[2026-11-19 15:07:14.055] [workload] [info] sys[127] finished, 50079850 cycles, exposed communication 10079850 cycles.
+[2026-11-19 15:07:14.055] [statistics] [info] sys[127]. Post statistics processing start.
+[2026-11-19 15:07:14.055] [statistics] [info] sys[127]. Post statistics processing end.
+[2026-11-19 15:07:14.055] [statistics] [info] sys[127], Wall time: 50079850
+[2026-11-19 15:07:14.055] [statistics] [info] sys[127], Comm time: 10079850
+[2026-11-19 15:07:14.055] [statistics] [info] sys[127], GPU time: 40000000
+[2026-11-19 15:07:14.064] [workload] [info] sys[86] finished, 50079872 cycles, exposed communication 79872 cycles.
+[2026-11-19 15:07:14.064] [statistics] [info] sys[86]. Post statistics processing start.
+[2026-11-19 15:07:14.064] [statistics] [info] sys[86]. Post statistics processing end.
+[2026-11-19 15:07:14.064] [statistics] [info] sys[86], Wall time: 50079872
+[2026-11-19 15:07:14.064] [statistics] [info] sys[86], Comm time: 79872
+[2026-11-19 15:07:14.064] [statistics] [info] sys[86], GPU time: 50000000
+[2026-11-19 15:07:14.072] [workload] [info] sys[94] finished, 50079890 cycles, exposed communication 10079890 cycles.
+[2026-11-19 15:07:14.072] [statistics] [info] sys[94]. Post statistics processing start.
+[2026-11-19 15:07:14.072] [statistics] [info] sys[94]. Post statistics processing end.
+[2026-11-19 15:07:14.072] [statistics] [info] sys[94], Wall time: 50079890
+[2026-11-19 15:07:14.072] [statistics] [info] sys[94], Comm time: 10079890
+[2026-11-19 15:07:14.072] [statistics] [info] sys[94], GPU time: 40000000
+[2026-11-19 15:07:14.082] [workload] [info] sys[7] finished, 50079915 cycles, exposed communication 10079915 cycles.
+[2026-11-19 15:07:14.082] [statistics] [info] sys[7]. Post statistics processing start.
+[2026-11-19 15:07:14.082] [statistics] [info] sys[7]. Post statistics processing end.
+[2026-11-19 15:07:14.082] [statistics] [info] sys[7], Wall time: 50079915
+[2026-11-19 15:07:14.082] [statistics] [info] sys[7], Comm time: 10079915
+[2026-11-19 15:07:14.082] [statistics] [info] sys[7], GPU time: 40000000
+[2026-11-19 15:07:14.088] [workload] [info] sys[88] finished, 50079931 cycles, exposed communication 10079931 cycles.
+[2026-11-19 15:07:14.088] [statistics] [info] sys[88]. Post statistics processing start.
+[2026-11-19 15:07:14.088] [statistics] [info] sys[88]. Post statistics processing end.
+[2026-11-19 15:07:14.088] [statistics] [info] sys[88], Wall time: 50079931
+[2026-11-19 15:07:14.088] [statistics] [info] sys[88], Comm time: 10079931
+[2026-11-19 15:07:14.088] [statistics] [info] sys[88], GPU time: 40000000
+[2026-11-19 15:07:14.099] [workload] [info] sys[53] finished, 50079963 cycles, exposed communication 10079963 cycles.
+[2026-11-19 15:07:14.099] [statistics] [info] sys[53]. Post statistics processing start.
+[2026-11-19 15:07:14.099] [statistics] [info] sys[53]. Post statistics processing end.
+[2026-11-19 15:07:14.099] [statistics] [info] sys[53], Wall time: 50079963
+[2026-11-19 15:07:14.099] [statistics] [info] sys[53], Comm time: 10079963
+[2026-11-19 15:07:14.099] [statistics] [info] sys[53], GPU time: 40000000
+[2026-11-19 15:07:14.104] [workload] [info] sys[37] finished, 50079977 cycles, exposed communication 10079977 cycles.
+[2026-11-19 15:07:14.104] [statistics] [info] sys[37]. Post statistics processing start.
+[2026-11-19 15:07:14.104] [statistics] [info] sys[37]. Post statistics processing end.
+[2026-11-19 15:07:14.104] [statistics] [info] sys[37], Wall time: 50079977
+[2026-11-19 15:07:14.104] [statistics] [info] sys[37], Comm time: 10079977
+[2026-11-19 15:07:14.104] [statistics] [info] sys[37], GPU time: 40000000
+[2026-11-19 15:07:14.114] [workload] [info] sys[67] finished, 50080008 cycles, exposed communication 80008 cycles.
+[2026-11-19 15:07:14.114] [statistics] [info] sys[67]. Post statistics processing start.
+[2026-11-19 15:07:14.114] [statistics] [info] sys[67]. Post statistics processing end.
+[2026-11-19 15:07:14.114] [statistics] [info] sys[67], Wall time: 50080008
+[2026-11-19 15:07:14.114] [statistics] [info] sys[67], Comm time: 80008
+[2026-11-19 15:07:14.114] [statistics] [info] sys[67], GPU time: 50000000
+[2026-11-19 15:07:14.117] [workload] [info] sys[115] finished, 50080018 cycles, exposed communication 10080018 cycles.
+[2026-11-19 15:07:14.117] [statistics] [info] sys[115]. Post statistics processing start.
+[2026-11-19 15:07:14.117] [statistics] [info] sys[115]. Post statistics processing end.
+[2026-11-19 15:07:14.117] [statistics] [info] sys[115], Wall time: 50080018
+[2026-11-19 15:07:14.117] [statistics] [info] sys[115], Comm time: 10080018
+[2026-11-19 15:07:14.117] [statistics] [info] sys[115], GPU time: 40000000
+[2026-11-19 15:07:14.126] [workload] [info] sys[69] finished, 50080050 cycles, exposed communication 10080050 cycles.
+[2026-11-19 15:07:14.126] [statistics] [info] sys[69]. Post statistics processing start.
+[2026-11-19 15:07:14.126] [statistics] [info] sys[69]. Post statistics processing end.
+[2026-11-19 15:07:14.126] [statistics] [info] sys[69], Wall time: 50080050
+[2026-11-19 15:07:14.126] [statistics] [info] sys[69], Comm time: 10080050
+[2026-11-19 15:07:14.126] [statistics] [info] sys[69], GPU time: 40000000
+[2026-11-19 15:07:14.127] [workload] [info] sys[103] finished, 50080056 cycles, exposed communication 10080056 cycles.
+[2026-11-19 15:07:14.127] [statistics] [info] sys[103]. Post statistics processing start.
+[2026-11-19 15:07:14.127] [statistics] [info] sys[103]. Post statistics processing end.
+[2026-11-19 15:07:14.127] [statistics] [info] sys[103], Wall time: 50080056
+[2026-11-19 15:07:14.127] [statistics] [info] sys[103], Comm time: 10080056
+[2026-11-19 15:07:14.127] [statistics] [info] sys[103], GPU time: 40000000
+[2026-11-19 15:07:14.128] [workload] [info] sys[25] finished, 50080058 cycles, exposed communication 10080058 cycles.
+[2026-11-19 15:07:14.128] [statistics] [info] sys[25]. Post statistics processing start.
+[2026-11-19 15:07:14.128] [statistics] [info] sys[25]. Post statistics processing end.
+[2026-11-19 15:07:14.128] [statistics] [info] sys[25], Wall time: 50080058
+[2026-11-19 15:07:14.128] [statistics] [info] sys[25], Comm time: 10080058
+[2026-11-19 15:07:14.128] [statistics] [info] sys[25], GPU time: 40000000
+[2026-11-19 15:07:14.133] [workload] [info] sys[117] finished, 50080079 cycles, exposed communication 10080079 cycles.
+[2026-11-19 15:07:14.133] [statistics] [info] sys[117]. Post statistics processing start.
+[2026-11-19 15:07:14.133] [statistics] [info] sys[117]. Post statistics processing end.
+[2026-11-19 15:07:14.133] [statistics] [info] sys[117], Wall time: 50080079
+[2026-11-19 15:07:14.133] [statistics] [info] sys[117], Comm time: 10080079
+[2026-11-19 15:07:14.133] [statistics] [info] sys[117], GPU time: 40000000
+[2026-11-19 15:07:14.139] [workload] [info] sys[83] finished, 50080107 cycles, exposed communication 10080107 cycles.
+[2026-11-19 15:07:14.139] [statistics] [info] sys[83]. Post statistics processing start.
+[2026-11-19 15:07:14.139] [statistics] [info] sys[83]. Post statistics processing end.
+[2026-11-19 15:07:14.139] [statistics] [info] sys[83], Wall time: 50080107
+[2026-11-19 15:07:14.139] [statistics] [info] sys[83], Comm time: 10080107
+[2026-11-19 15:07:14.139] [statistics] [info] sys[83], GPU time: 40000000
+[2026-11-19 15:07:14.149] [workload] [info] sys[85] finished, 50080159 cycles, exposed communication 10080159 cycles.
+[2026-11-19 15:07:14.149] [statistics] [info] sys[85]. Post statistics processing start.
+[2026-11-19 15:07:14.149] [statistics] [info] sys[85]. Post statistics processing end.
+[2026-11-19 15:07:14.149] [statistics] [info] sys[85], Wall time: 50080159
+[2026-11-19 15:07:14.149] [statistics] [info] sys[85], Comm time: 10080159
+[2026-11-19 15:07:14.149] [statistics] [info] sys[85], GPU time: 40000000
+[2026-11-19 15:07:14.157] [workload] [info] sys[92] finished, 50080210 cycles, exposed communication 80210 cycles.
+[2026-11-19 15:07:14.157] [statistics] [info] sys[92]. Post statistics processing start.
+[2026-11-19 15:07:14.157] [statistics] [info] sys[92]. Post statistics processing end.
+[2026-11-19 15:07:14.157] [statistics] [info] sys[92], Wall time: 50080210
+[2026-11-19 15:07:14.157] [statistics] [info] sys[92], Comm time: 80210
+[2026-11-19 15:07:14.157] [statistics] [info] sys[92], GPU time: 50000000
+[2026-11-19 15:07:14.158] [workload] [info] sys[5] finished, 50080217 cycles, exposed communication 10080217 cycles.
+[2026-11-19 15:07:14.158] [statistics] [info] sys[5]. Post statistics processing start.
+[2026-11-19 15:07:14.158] [statistics] [info] sys[5]. Post statistics processing end.
+[2026-11-19 15:07:14.158] [statistics] [info] sys[5], Wall time: 50080217
+[2026-11-19 15:07:14.158] [statistics] [info] sys[5], Comm time: 10080217
+[2026-11-19 15:07:14.158] [statistics] [info] sys[5], GPU time: 40000000
+[2026-11-19 15:07:14.176] [workload] [info] sys[71] finished, 50080352 cycles, exposed communication 10080352 cycles.
+[2026-11-19 15:07:14.176] [statistics] [info] sys[71]. Post statistics processing start.
+[2026-11-19 15:07:14.176] [statistics] [info] sys[71]. Post statistics processing end.
+[2026-11-19 15:07:14.176] [statistics] [info] sys[71], Wall time: 50080352
+[2026-11-19 15:07:14.176] [statistics] [info] sys[71], Comm time: 10080352
+[2026-11-19 15:07:14.176] [statistics] [info] sys[71], GPU time: 40000000
+[2026-11-19 15:07:14.179] [workload] [info] sys[119] finished, 50080381 cycles, exposed communication 10080381 cycles.
+[2026-11-19 15:07:14.179] [statistics] [info] sys[119]. Post statistics processing start.
+[2026-11-19 15:07:14.179] [statistics] [info] sys[119]. Post statistics processing end.
+[2026-11-19 15:07:14.179] [statistics] [info] sys[119], Wall time: 50080381
+[2026-11-19 15:07:14.179] [statistics] [info] sys[119], Comm time: 10080381
+[2026-11-19 15:07:14.179] [statistics] [info] sys[119], GPU time: 40000000
+[2026-11-19 15:07:14.184] [workload] [info] sys[87] finished, 50080437 cycles, exposed communication 10080437 cycles.
+[2026-11-19 15:07:14.184] [statistics] [info] sys[87]. Post statistics processing start.
+[2026-11-19 15:07:14.184] [statistics] [info] sys[87]. Post statistics processing end.
+[2026-11-19 15:07:14.184] [statistics] [info] sys[87], Wall time: 50080437
+[2026-11-19 15:07:14.184] [statistics] [info] sys[87], Comm time: 10080437
+[2026-11-19 15:07:14.184] [statistics] [info] sys[87], GPU time: 40000000
+[2026-11-19 15:07:14.244] [workload] [info] sys[18] finished, 50080996 cycles, exposed communication 10080996 cycles.
+[2026-11-19 15:07:14.244] [statistics] [info] sys[18]. Post statistics processing start.
+[2026-11-19 15:07:14.244] [statistics] [info] sys[18]. Post statistics processing end.
+[2026-11-19 15:07:14.244] [statistics] [info] sys[18], Wall time: 50080996
+[2026-11-19 15:07:14.244] [statistics] [info] sys[18], Comm time: 10080996
+[2026-11-19 15:07:14.244] [statistics] [info] sys[18], GPU time: 40000000
+[2026-11-19 15:07:14.258] [workload] [info] sys[22] finished, 50081399 cycles, exposed communication 10081399 cycles.
+[2026-11-19 15:07:14.258] [statistics] [info] sys[22]. Post statistics processing start.
+[2026-11-19 15:07:14.258] [statistics] [info] sys[22]. Post statistics processing end.
+[2026-11-19 15:07:14.258] [statistics] [info] sys[22], Wall time: 50081399
+[2026-11-19 15:07:14.258] [statistics] [info] sys[22], Comm time: 10081399
+[2026-11-19 15:07:14.258] [statistics] [info] sys[22], GPU time: 40000000
+[2026-11-19 15:07:14.270] [workload] [info] sys[16] finished, 50081671 cycles, exposed communication 10081671 cycles.
+[2026-11-19 15:07:14.270] [statistics] [info] sys[16]. Post statistics processing start.
+[2026-11-19 15:07:14.271] [statistics] [info] sys[16]. Post statistics processing end.
+[2026-11-19 15:07:14.271] [statistics] [info] sys[16], Wall time: 50081671
+[2026-11-19 15:07:14.271] [statistics] [info] sys[16], Comm time: 10081671
+[2026-11-19 15:07:14.271] [statistics] [info] sys[16], GPU time: 40000000
+[2026-11-19 15:07:14.287] [workload] [info] sys[19] finished, 50081929 cycles, exposed communication 10081929 cycles.
+[2026-11-19 15:07:14.287] [statistics] [info] sys[19]. Post statistics processing start.
+[2026-11-19 15:07:14.287] [statistics] [info] sys[19]. Post statistics processing end.
+[2026-11-19 15:07:14.287] [statistics] [info] sys[19], Wall time: 50081929
+[2026-11-19 15:07:14.287] [statistics] [info] sys[19], Comm time: 10081929
+[2026-11-19 15:07:14.287] [statistics] [info] sys[19], GPU time: 40000000
+[2026-11-19 15:07:14.289] [workload] [info] sys[20] finished, 50081953 cycles, exposed communication 10081953 cycles.
+[2026-11-19 15:07:14.289] [statistics] [info] sys[20]. Post statistics processing start.
+[2026-11-19 15:07:14.289] [statistics] [info] sys[20]. Post statistics processing end.
+[2026-11-19 15:07:14.289] [statistics] [info] sys[20], Wall time: 50081953
+[2026-11-19 15:07:14.289] [statistics] [info] sys[20], Comm time: 10081953
+[2026-11-19 15:07:14.289] [statistics] [info] sys[20], GPU time: 40000000
+[2026-11-19 15:07:14.306] [workload] [info] sys[23] finished, 50082216 cycles, exposed communication 10082216 cycles.
+[2026-11-19 15:07:14.306] [statistics] [info] sys[23]. Post statistics processing start.
+[2026-11-19 15:07:14.306] [statistics] [info] sys[23]. Post statistics processing end.
+[2026-11-19 15:07:14.306] [statistics] [info] sys[23], Wall time: 50082216
+[2026-11-19 15:07:14.306] [statistics] [info] sys[23], Comm time: 10082216
+[2026-11-19 15:07:14.306] [statistics] [info] sys[23], GPU time: 40000000
+[2026-11-19 15:07:14.307] [workload] [info] sys[17] finished, 50082236 cycles, exposed communication 10082236 cycles.
+[2026-11-19 15:07:14.307] [statistics] [info] sys[17]. Post statistics processing start.
+[2026-11-19 15:07:14.307] [statistics] [info] sys[17]. Post statistics processing end.
+[2026-11-19 15:07:14.307] [statistics] [info] sys[17], Wall time: 50082236
+[2026-11-19 15:07:14.307] [statistics] [info] sys[17], Comm time: 10082236
+[2026-11-19 15:07:14.307] [statistics] [info] sys[17], GPU time: 40000000
+[2026-11-19 15:07:14.313] [workload] [info] sys[21] finished, 50082518 cycles, exposed communication 82518 cycles.
+[2026-11-19 15:07:14.313] [statistics] [info] sys[21]. Post statistics processing start.
+[2026-11-19 15:07:14.313] [statistics] [info] sys[21]. Post statistics processing end.
+[2026-11-19 15:07:14.313] [statistics] [info] sys[21], Wall time: 50082518
+[2026-11-19 15:07:14.313] [statistics] [info] sys[21], Comm time: 82518
+[2026-11-19 15:07:14.313] [statistics] [info] sys[21], GPU time: 50000000

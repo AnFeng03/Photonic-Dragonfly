@@ -1,0 +1,17 @@
+Longest compute chain (cycles) 49236000 rank 21
+
+a=2 synthetic-transformer: last=29, T=49590058, H=354058, H/T=0.714%
+Cross-group flows 131072/327680 (40.00%)
+Cross-group MiB 1800/122760 (1.466%), max 64 KiB
+
+a=2 electrical-dragonfly: last=21, T=52071381, H=2835381, H/T=5.445%
+Cross-group flows 131072/327680 (40.00%)
+Cross-group MiB 1800/122760 (1.466%), max 64 KiB
+
+a=16 synthetic-transformer: last=29, T=49608233, H=372233, H/T=0.750%
+Cross-group flows 32768/327680 (10.00%)
+Cross-group MiB 120/122760 (0.098%), max 8 KiB
+
+a=16 electrical-dragonfly: last=21, T=52686240, H=3450240, H/T=6.549%
+Cross-group flows 32768/327680 (10.00%)
+Cross-group MiB 120/122760 (0.098%), max 8 KiB

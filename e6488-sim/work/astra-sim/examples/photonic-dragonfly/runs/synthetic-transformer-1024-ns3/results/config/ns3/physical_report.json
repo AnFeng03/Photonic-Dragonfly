@@ -1,0 +1,29 @@
+{
+  "design": {
+    "radix": 128,
+    "p": 64,
+    "a": 1,
+    "h": 15,
+    "g": 16
+  },
+  "link_rate_gbps": 11264,
+  "link_delays_ms": {
+    "endpoint_to_switch": 1e-05,
+    "within_group_switch": 1.5e-05,
+    "between_group_switch": 0.00015
+  },
+  "optical_worst_loss_db": 26.3419,
+  "optical_worst_margin_db": 0.007800043360187914,
+  "logical_dimensions": [
+    64,
+    16
+  ],
+  "topology_counts": {
+    "gpu_endpoints": 1024,
+    "switches": 16,
+    "physical_links": 1144,
+    "local_switch_links": 0,
+    "global_switch_links": 120
+  },
+  "model_scope": "Static Dragonfly graph with aggregated 16-plane link rates. ASTRA ns-3 models packet transport and queueing; it does not model optical attenuation or OCS reconfiguration."
+}

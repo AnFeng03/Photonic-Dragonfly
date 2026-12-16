@@ -1,0 +1,42 @@
+{
+  "fabric": "electrical Dragonfly",
+  "design": {
+    "radix": 64,
+    "p": 4,
+    "a": 8,
+    "h": 4,
+    "g": 32
+  },
+  "rails": 6,
+  "port_rate_gbps": 800,
+  "aggregated_link_rate_gbps": 4800,
+  "latency_ns_per_hop": 1000.0,
+  "latency_assumption": "Draft electrical ASTRA baseline assumption; not a measured switch or cable latency.",
+  "power_estimate": {
+    "switch_power_kw": 88.0,
+    "link_power_kw": 25.55904,
+    "total_power_kw": 113.55904,
+    "photonic_reference_power_kw": 118.552,
+    "difference_from_photonic_percent": -4.211620217288625,
+    "photonic_reference_basis": "Draft optical power estimate for the 1,024-endpoint radix-64 design; not a measured result.",
+    "switch_power_method": "Used switch ports (3840 per rail) scaled at 275 W per 72 ports.",
+    "link_power_method": "800 Gb/s per GPU per rail, 1.3 pJ/bit, four direction factor, multiplied by six rails."
+  },
+  "logical_dimensions": [
+    32,
+    32
+  ],
+  "topology_counts_per_rail": {
+    "gpu_endpoints": 1024,
+    "switches": 256,
+    "physical_links": 2432,
+    "local_switch_links": 896,
+    "global_switch_links": 512
+  },
+  "physical_hardware_estimate": {
+    "switches": 1536,
+    "switch_ports": 23040,
+    "links": 14592
+  },
+  "astra_aggregation": "ASTRA ns-3 uses the same Dragonfly switch graph with each link represented as one 4.8 Tb/s aggregate bundle. This assumes ideal striping over six 800 Gb/s rails; independent rail routing, imbalance, and failures are not modeled."
+}

@@ -1,0 +1,40 @@
+{
+  "design": {
+    "radix": 64,
+    "p": 32,
+    "a": 16,
+    "h": 16,
+    "g": 2
+  },
+  "link_rate_gbps": 288,
+  "nominal_link_rate_gbps": 9216,
+  "sensitivity_scales": {
+    "link_rate": 0.03125,
+    "global_delay": 10.0
+  },
+  "link_rate_assumption": "18 wavelengths x 32 Gb/s x 16 planes; base rate 9216 Gbps before sensitivity scaling",
+  "link_delays_ms": {
+    "endpoint_to_switch": 1e-05,
+    "within_group_switch": 1.5e-05,
+    "between_group_switch": 0.0014999999999999998
+  },
+  "optical_worst_loss_db": 22.169999999999995,
+  "optical_worst_margin_db": 0.0,
+  "logical_dimensions": [
+    512,
+    2
+  ],
+  "topology_counts": {
+    "gpu_endpoints": 1024,
+    "switches": 32,
+    "physical_links": 1520,
+    "local_switch_links": 240,
+    "global_switch_links": 256
+  },
+  "astra_fiber_length_assumptions_m": {
+    "endpoint": 2.0,
+    "local": 3.0,
+    "global": 30.0
+  },
+  "model_scope": "Static Dragonfly graph with aggregated 16-plane link rates. ASTRA ns-3 models packet transport and queueing; it does not model optical attenuation or OCS reconfiguration. A failed optical link budget does not prevent packet-model execution when explicitly allowed."
+}

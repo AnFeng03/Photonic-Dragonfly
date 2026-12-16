@@ -1,0 +1,14 @@
+Sensitivity analysis: photonic/electrical Dragonfly
+End-to-end metric: latest-rank ASTRA completion cycles for the same 1,024-rank synthetic transformer-style trace.
+Design parameters: photonic aggregate link rate (0.125x, 0.25x) and optical transceiver energy (259, 5000 fJ/bit).
+The 5000 fJ/bit point is a high-energy stress assumption, not a validated device specification.
+At each point, electrical rails are reselected to the nearest estimated photonic-power match; this remains an estimate, not measured power.
+
+rate=0.125x, energy=259 fJ/bit: photonic=52,257,147 cycles, electrical=52,686,240 cycles, speedup=1.008x, winner=photonic, rails=2, power delta=+21.67%.
+rate=0.25x, energy=259 fJ/bit: photonic=50,919,052 cycles, electrical=52,686,240 cycles, speedup=1.035x, winner=photonic, rails=2, power delta=+19.81%.
+rate=0.125x, energy=5000 fJ/bit: photonic=52,257,147 cycles, electrical=52,686,240 cycles, speedup=1.008x, winner=photonic, rails=2, power delta=-5.27%.
+rate=0.25x, energy=5000 fJ/bit: photonic=50,919,052 cycles, electrical=51,837,954 cycles, speedup=1.018x, winner=photonic, rails=3, power delta=+15.18%.
+
+No winner crossover occurred inside the tested 2x2 matrix; the sampled range does not locate a change in outcome.
+
+Interpretation: link-rate changes affect packet serialization capacity; transceiver energy changes the estimated photonic power and therefore the selected electrical rail count. ASTRA does not model optical attenuation, wavelength contention, or OCS reconfiguration, so those effects cannot explain packet completion differences in this sweep.

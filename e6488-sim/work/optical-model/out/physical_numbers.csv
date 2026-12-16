@@ -1,0 +1,25 @@
+parameter,value,unit,source,status
+Comb lines per fiber,22,,Innolume COMB1310-50-CoC,sourced (preliminary spec)
+Power per line,5.0,mW (7.0 dBm),Innolume,sourced
+Data rate per line,32,Gb/s,"Wang 2025, range 16-32",sourced
+Fiber bandwidth,704,Gb/s one direction,22 x 32,derived
+Fibers (planes) per GPU,16,,Wang 2025 (16); SiPAM (18),sourced
+Receiver sensitivity,-19.36,dBm @32 Gb/s,Wang 2025 Table I,sourced
+Fixed link loss (no switches),16.33,dB,"Wang 2025 adapted to 22 lines, 3 interleaver stages",adapted
+  comb-to-fiber coupling,2.2,dB,placeholder for bare chip,ASSUMED
+  modulator penalties,7.29,dB,Wang 2025,sourced
+Budget left for switches,10.03,dB,launch - sensitivity - fixed,derived
+Switch loss per crossing R16,3.45,dB worst (median 3.40),"OCS paper Fig. 4(c), read from plot",estimated
+Switch loss per crossing R32,4.0,dB worst (median 3.85),OCS paper Table II (upper bound),sourced (bound)
+Switch loss per crossing R64,4.5,dB worst (median 4.30),OCS paper Table II (upper bound),sourced (bound)
+Switch loss per crossing R128,5.0,dB worst (median 4.85),OCS paper Table II (upper bound),sourced (bound)
+Fiber loss,0.35,dB/km,typical O-band fiber,ASSUMED
+Fiber lengths endpoint/local/global,2 / 3 / 30,m,,ASSUMED
+Optical link energy,432.4,fJ/bit,SiPAM 64-color reference,sourced (transceiver only)
+Electrical link energy,1.3,pJ/bit,SiPAM,sourced
+Electrical switch power,275,"W @ 72 ports, scaled by ports",SiPAM,sourced
+Electrical port rate,800,Gb/s,,ASSUMED
+Electrical switch radix,64,,,ASSUMED
+Laser wall-plug efficiency,0.1,,,ASSUMED
+Optical switch static power,0,W,circuit switch holds state,ASSUMED; reconfiguration energy not modeled
+Crosstalk and blocking (Benes),not in budget,,OCS paper,NOT MODELED

@@ -1,0 +1,19 @@
+FROM e6488-sim
+
+ARG JOBS=1
+ENV ASTRA_SIM=/opt/astra-sim
+
+RUN cd /opt/astra-sim \
+    && git submodule update --init --recursive extern/network_backend/ns-3 \
+    && python3 -c 'import sys; from pathlib import Path; p=Path(sys.argv[1]); s=p.read_text(); old="./ns3 build AstraSimNetwork -j $(nproc)"; assert old in s, "Unexpected ASTRA ns-3 build script"; p.write_text(s.replace(old, f"./ns3 build AstraSimNetwork -j {sys.argv[2]}"))' \
+         build/astra_ns3/build.sh "${JOBS}" \
+    && ./build/astra_ns3/build.sh \
+    && (cd extern/graph_frontend/chakra/schema/protobuf \
+        && /opt/protobuf/bin/protoc --version \
+        && /opt/protobuf/bin/protoc --proto_path=. --python_out=. et_def.proto) \
+    && cp extern/graph_frontend/chakra/schema/protobuf/et_def_pb2.py \
+         "$(python -c 'import site; print(site.getsitepackages()[0] + "/chakra/schema/protobuf/et_def_pb2.py")')" \
+    && python -c "from chakra.schema.protobuf import et_def_pb2"
+
+ENV ASTRA_NS3_BIN=/opt/astra-sim/extern/network_backend/ns-3/build/scratch/ns3.42-AstraSimNetwork-default \
+    PATH=/opt/astra-sim/extern/network_backend/ns-3/build/scratch:$PATH

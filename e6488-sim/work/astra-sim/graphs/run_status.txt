@@ -1,0 +1,5 @@
+calibration: COMPLETED
+ns-3 fixed-path calibration: COMPLETED
+known analytical calibration: COMPLETED
+photonic: COMPLETED
+electrical: COMPLETED

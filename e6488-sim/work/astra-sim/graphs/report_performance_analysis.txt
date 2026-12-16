@@ -1,0 +1,14 @@
+Paired end-to-end performance analysis
+Metric: latest-rank completion cycles for the same synthetic 1,024-rank transformer-style workload within each topology.
+
+Original (p=4,a=8,h=4,g=32): photonic=49,593,381 cycles, electrical=51,422,708 cycles; photonic/electrical speedup=1.037x, photonic time change=-3.56%, winner=photonic.
+  Modeled aggregate endpoint rate: photonic=9,216 Gb/s, electrical=3,200 Gb/s (2.88x); electrical estimated-power difference=+1.53%.
+  Feasibility limit: photonic link budget is open by 1.463 dB, so its packet result is not a feasible photonic implementation.
+a=2 (p=32,a=2,h=30,g=16): photonic=49,590,058 cycles, electrical=52,071,381 cycles; photonic/electrical speedup=1.050x, photonic time change=-4.77%, winner=photonic.
+  Modeled aggregate endpoint rate: photonic=9,216 Gb/s, electrical=1,600 Gb/s (5.76x); electrical estimated-power difference=+9.73%.
+  Feasibility limit: modeled optical margin is 0 dB; no additional link-budget margin is available.
+a=16 (p=32,a=16,h=16,g=2): photonic=49,608,233 cycles, electrical=52,686,240 cycles; photonic/electrical speedup=1.062x, photonic time change=-5.84%, winner=photonic.
+  Modeled aggregate endpoint rate: photonic=9,216 Gb/s, electrical=1,600 Gb/s (5.76x); electrical estimated-power difference=+9.73%.
+  Feasibility limit: modeled optical margin is 0 dB; no additional link-budget margin is available.
+
+Interpretation limits: each pair holds workload and Dragonfly shape fixed, but does not equalize aggregate bandwidth or per-hop latency. The completion difference therefore combines serialization, modeled latency, and packet queueing; it is not an isolated optical-medium effect. The optical model separately checks loss budget, while ASTRA ns-3 does not simulate optical attenuation, wavelength contention, or OCS reconfiguration. Use the flow-tail plots and physical reports to discuss contention and modeled assumptions; do not treat estimated power as measured power.

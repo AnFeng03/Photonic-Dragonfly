@@ -1,0 +1,468 @@
+{
+  "calA": {
+    "scale": [
+      {
+        "radix": 15,
+        "p": 4,
+        "balanced_formula": 1056,
+        "max_endpoints_code": 1056,
+        "split": [
+          4,
+          8,
+          4
+        ]
+      },
+      {
+        "radix": 63,
+        "p": 16,
+        "balanced_formula": 262656,
+        "max_endpoints_code": 262656,
+        "split": [
+          16,
+          32,
+          16
+        ]
+      }
+    ],
+    "balanced_p4": {
+      "endpoints": 1056,
+      "ports": 15,
+      "switches": 264,
+      "diameter_hops": 3,
+      "group_pairs": 528,
+      "links_per_pair": [
+        1
+      ]
+    }
+  },
+  "calB": [
+    {
+      "radix": 16,
+      "worst": 3.45,
+      "median": 3.4,
+      "components": 3.45,
+      "stages": 7,
+      "diff_vs_median": 0.05,
+      "source": "Fig. 4(c), read from plot"
+    },
+    {
+      "radix": 32,
+      "worst": 4.0,
+      "median": 3.85,
+      "components": 3.85,
+      "stages": 9,
+      "diff_vs_median": -0.0,
+      "source": "Table II (worst), Fig. 4(c) (median)"
+    },
+    {
+      "radix": 64,
+      "worst": 4.5,
+      "median": 4.3,
+      "components": 4.25,
+      "stages": 11,
+      "diff_vs_median": -0.05,
+      "source": "Table II (worst), Fig. 4(c) (median)"
+    },
+    {
+      "radix": 128,
+      "worst": 5.0,
+      "median": 4.85,
+      "components": 4.65,
+      "stages": 13,
+      "diff_vs_median": -0.2,
+      "source": "Table II (worst), Fig. 4(c) (median)"
+    }
+  ],
+  "per_radix": {
+    "16": {
+      "design": [
+        4,
+        8,
+        4,
+        32
+      ],
+      "ports": 15,
+      "switches_plane": 256,
+      "switches_total": 4096,
+      "crossings": 4,
+      "sw_db": 3.45,
+      "fixed_db": 16.33,
+      "worst_db": 30.144,
+      "margin_db": -3.7942999566398115,
+      "closes": false,
+      "need_dbm": 10.783999999999999,
+      "need_mw": 11.978432778258545,
+      "comb_multiple": 2.395686555651709,
+      "laser_optical_kw": 4.317602138057736,
+      "laser_wall_kw": 43.17602138057735,
+      "xcvr_kw": 4.9874468864,
+      "total_kw": 48.163468266977354,
+      "ratio_vs_elec": 0.21388506207862357,
+      "bisection_ratio": 0.5,
+      "bisection_tbps": 2883.584,
+      "per_endpoint_tbps": 11.264,
+      "max_loss_per_switch": 2.504925010840047,
+      "budget_db": 10.019700043360189,
+      "pairs_closing": 0.04594330400782014,
+      "max_endpoints": 1332,
+      "max_split": [
+        4,
+        9,
+        4
+      ]
+    },
+    "32": {
+      "design": [
+        8,
+        16,
+        8,
+        8
+      ],
+      "ports": 31,
+      "switches_plane": 128,
+      "switches_total": 2048,
+      "crossings": 3,
+      "sw_db": 4.0,
+      "fixed_db": 16.33,
+      "worst_db": 28.34295,
+      "margin_db": -1.9932499566398114,
+      "closes": false,
+      "need_dbm": 8.982949999999999,
+      "need_mw": 7.9121588887232,
+      "comb_multiple": 1.58243177774464,
+      "laser_optical_kw": 2.8519218471225,
+      "laser_wall_kw": 28.519218471225,
+      "xcvr_kw": 4.9874468864,
+      "total_kw": 33.506665357624996,
+      "ratio_vs_elec": 0.14879690890070216,
+      "bisection_ratio": 0.56640625,
+      "bisection_tbps": 3266.56,
+      "per_endpoint_tbps": 11.264,
+      "max_loss_per_switch": 3.3399000144533963,
+      "budget_db": 10.019700043360189,
+      "pairs_closing": 0.17888563049853373,
+      "max_endpoints": 18632,
+      "max_split": [
+        8,
+        17,
+        8
+      ]
+    },
+    "64": {
+      "design": [
+        38,
+        1,
+        26,
+        27
+      ],
+      "ports": 64,
+      "switches_plane": 27,
+      "switches_total": 432,
+      "crossings": 2,
+      "sw_db": 4.5,
+      "fixed_db": 16.33,
+      "worst_db": 25.3419,
+      "margin_db": 1.007800043360188,
+      "closes": true,
+      "need_dbm": 5.9818999999999996,
+      "need_mw": 5.0,
+      "comb_multiple": 1.0,
+      "laser_optical_kw": 1.80224,
+      "laser_wall_kw": 18.0224,
+      "xcvr_kw": 4.9874468864,
+      "total_kw": 23.0098468864,
+      "ratio_vs_elec": 0.10218247785721907,
+      "bisection_ratio": 0.35546875,
+      "bisection_tbps": 2050.048,
+      "per_endpoint_tbps": 11.264,
+      "max_loss_per_switch": 5.009850021680094,
+      "budget_db": 10.019700043360189,
+      "pairs_closing": 1.0,
+      "max_endpoints": 279312,
+      "max_split": [
+        16,
+        33,
+        16
+      ]
+    },
+    "128": {
+      "design": [
+        114,
+        1,
+        8,
+        9
+      ],
+      "ports": 122,
+      "switches_plane": 9,
+      "switches_total": 144,
+      "crossings": 2,
+      "sw_db": 5.0,
+      "fixed_db": 16.33,
+      "worst_db": 26.3419,
+      "margin_db": 0.007800043360187914,
+      "closes": true,
+      "need_dbm": 6.9818999999999996,
+      "need_mw": 5.0,
+      "comb_multiple": 1.0,
+      "laser_optical_kw": 1.80224,
+      "laser_wall_kw": 18.0224,
+      "xcvr_kw": 4.9874468864,
+      "total_kw": 23.0098468864,
+      "ratio_vs_elec": 0.10218247785721907,
+      "bisection_ratio": 0.0390625,
+      "bisection_tbps": 225.28,
+      "per_endpoint_tbps": 11.264,
+      "max_loss_per_switch": 5.009850021680094,
+      "budget_db": 10.019700043360189,
+      "pairs_closing": 1.0,
+      "max_endpoints": 4328480,
+      "max_split": [
+        32,
+        65,
+        32
+      ]
+    }
+  },
+  "elec": {
+    "per_gpu_gbps": 11264,
+    "p_switch_kw": 165.20533333333336,
+    "p_link_kw": 59.978547199999994,
+    "total_kw": 225.18388053333334,
+    "leaf": 451,
+    "spine": 226
+  },
+  "mem64": {
+    "16": {
+      "design": [
+        5,
+        8,
+        4,
+        28
+      ],
+      "crossings": 4,
+      "worst_db": 30.144,
+      "margin_db": -3.7942999566398115,
+      "total_kw": 51.17368503366344,
+      "elec_kw": 239.25787306666666
+    },
+    "32": {
+      "design": [
+        8,
+        16,
+        8,
+        9
+      ],
+      "crossings": 4,
+      "worst_db": 32.344,
+      "margin_db": -5.994299956639814,
+      "total_kw": 81.43191960265361,
+      "elec_kw": 239.25787306666666
+    },
+    "64": {
+      "design": [
+        14,
+        28,
+        14,
+        3
+      ],
+      "crossings": 4,
+      "worst_db": 34.344,
+      "margin_db": -7.994299956639814,
+      "total_kw": 125.96145106244362,
+      "elec_kw": 239.25787306666666
+    },
+    "128": {
+      "design": [
+        109,
+        1,
+        18,
+        10
+      ],
+      "crossings": 2,
+      "worst_db": 26.3419,
+      "margin_db": 0.007800043360187914,
+      "total_kw": 24.447962316799998,
+      "elec_kw": 239.25787306666666
+    }
+  },
+  "need_to_close": {
+    "16": {
+      "gap_db": 3.7942999566398115,
+      "cut_per_switch": 0.9485749891599529,
+      "fixed_cut": 3.7942999566398115,
+      "comb_multiple": 2.39568655565171,
+      "max_L_close": 2.504925010840047
+    },
+    "32": {
+      "gap_db": 1.9932499566398114,
+      "cut_per_switch": 0.6644166522132705,
+      "fixed_cut": 1.9932499566398114,
+      "comb_multiple": 1.5824317777446404,
+      "max_L_close": 3.3399000144533963
+    }
+  },
+  "lever_table": [
+    [
+      16,
+      0,
+      2.5,
+      5.22
+    ],
+    [
+      16,
+      2,
+      3.0,
+      5.72
+    ],
+    [
+      16,
+      4,
+      3.5,
+      6.22
+    ],
+    [
+      16,
+      6,
+      4.0,
+      6.72
+    ],
+    [
+      32,
+      0,
+      3.34,
+      6.96
+    ],
+    [
+      32,
+      2,
+      4.0,
+      7.63
+    ],
+    [
+      32,
+      4,
+      4.67,
+      8.29
+    ],
+    [
+      32,
+      6,
+      5.34,
+      8.96
+    ]
+  ],
+  "curves": {
+    "L": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75,
+      2.0,
+      2.25,
+      2.5,
+      2.75,
+      3.0,
+      3.25,
+      3.5,
+      3.75,
+      4.0,
+      4.25,
+      4.5,
+      4.75,
+      5.0,
+      5.25,
+      5.5,
+      5.75,
+      6.0,
+      6.25,
+      6.5,
+      6.75,
+      7.0,
+      7.25,
+      7.5,
+      7.75,
+      8.0
+    ],
+    "R16": [
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      27.6,
+      33.5,
+      40.9,
+      50.2,
+      61.9,
+      76.6,
+      95.2,
+      118.6,
+      148.0,
+      185.0,
+      231.6,
+      290.2,
+      364.1,
+      457.1,
+      574.2,
+      721.5,
+      907.1,
+      1140.6,
+      1434.7,
+      1804.9,
+      2270.9,
+      2857.6
+    ],
+    "R16_parity": 5.218919151598743,
+    "R16_fiber": 0.013999999999999346,
+    "R16_n": 4,
+    "R32": [
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      23.0,
+      25.2,
+      29.0,
+      33.5,
+      38.9,
+      45.3,
+      52.9,
+      61.9,
+      72.6,
+      85.4,
+      100.5,
+      118.5,
+      139.9,
+      165.4,
+      195.6,
+      231.5,
+      274.2,
+      325.0,
+      385.3,
+      457.0
+    ],
+    "R32_parity": 6.958908868798324,
+    "R32_fiber": 0.012950000000000017,
+    "R32_n": 3,
+    "elec_kw": 225.18388053333334
+  }
+}

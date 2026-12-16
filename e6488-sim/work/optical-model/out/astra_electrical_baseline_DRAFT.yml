@@ -1,0 +1,5 @@
+# DRAFT electrical baseline for the ASTRA-sim analytical backend -- check keys against the TA starter config
+topology: [ Switch ]
+npus_count: [ 1024 ]
+bandwidth: [ 1408.0 ]   # GB/s per NPU = 11.26 Tb/s, same injection as the optical design
+latency: [ 1000.0 ]        # ns, ASSUMED; replace with the TA value

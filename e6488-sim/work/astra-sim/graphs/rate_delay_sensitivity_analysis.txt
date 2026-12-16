@@ -1,0 +1,16 @@
+Sensitivity analysis: a=16 photonic/electrical Dragonfly
+Parameters: photonic aggregate link-rate scale (0.03125x, 0.12x, 0.125x) and photonic global-link propagation-delay scale (1x, 10x).
+Metric: latest-rank completion cycles for the same 1,024-rank synthetic transformer-style trace.
+Electrical rails are reselected to the nearest modeled photonic-power match at each link-rate point; each electrical result is reused across the photonic delay settings because the electrical config does not depend on photonic propagation delay. Transceiver energy is fixed at 259 fJ/bit.
+The 10x delay point is a latency stress case, not a measured deployment distance.
+The 0.120x refinement point was sampled only at 1x global delay.
+At 1x delay, the 0.120x and 0.125x samples have identical latest-rank cycles; treat the interpolation as a bracket estimate, not a validated linear response curve.
+
+rate=0.03125x (288 Gb/s), global delay=1x (150 ns): photonic=62,078,786 cycles, electrical=52,686,240 cycles, speedup=0.849x, winner=electrical, rails=2, power delta=+23.11%.
+rate=0.12x (1106 Gb/s), global delay=1x (150 ns): photonic=52,257,147 cycles, electrical=52,686,240 cycles, speedup=1.008x, winner=photonic, rails=2, power delta=+21.75%.
+rate=0.125x (1152 Gb/s), global delay=1x (150 ns): photonic=52,257,147 cycles, electrical=52,686,240 cycles, speedup=1.008x, winner=photonic, rails=2, power delta=+21.67%.
+rate=0.03125x (288 Gb/s), global delay=10x (1500 ns): photonic=62,066,722 cycles, electrical=52,686,240 cycles, speedup=0.849x, winner=electrical, rails=2, power delta=+23.11%.
+rate=0.125x (1152 Gb/s), global delay=10x (1500 ns): photonic=52,253,583 cycles, electrical=52,686,240 cycles, speedup=1.008x, winner=photonic, rails=2, power delta=+21.67%.
+
+At global_delay_scale=1.0, winner changes between link_rate_scale=0.03125 (electrical) and link_rate_scale=0.12 (photonic); linear estimate of equal E2E time: 0.1154.
+At global_delay_scale=10.0, winner changes between link_rate_scale=0.03125 (electrical) and link_rate_scale=0.125 (photonic); linear estimate of equal E2E time: 0.1201.

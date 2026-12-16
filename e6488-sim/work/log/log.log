@@ -1,0 +1,672 @@
+[2026-11-19 02:32:52.259] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:32:52.260] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:32:52.260] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:32:52.260] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:32:52.273] [workload] [info] sys[0] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:32:52.273] [statistics] [info] sys[0]. Post statistics processing start.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[0]. Post statistics processing end.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[0], Wall time: 64440
+[2026-11-19 02:32:52.274] [statistics] [info] sys[0], Comm time: 64440
+[2026-11-19 02:32:52.274] [workload] [info] sys[1] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[1]. Post statistics processing start.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[1]. Post statistics processing end.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[1], Wall time: 64440
+[2026-11-19 02:32:52.274] [statistics] [info] sys[1], Comm time: 64440
+[2026-11-19 02:32:52.274] [workload] [info] sys[2] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[2]. Post statistics processing start.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[2]. Post statistics processing end.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[2], Wall time: 64440
+[2026-11-19 02:32:52.274] [statistics] [info] sys[2], Comm time: 64440
+[2026-11-19 02:32:52.274] [workload] [info] sys[3] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[3]. Post statistics processing start.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[3]. Post statistics processing end.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[3], Wall time: 64440
+[2026-11-19 02:32:52.274] [statistics] [info] sys[3], Comm time: 64440
+[2026-11-19 02:32:52.274] [workload] [info] sys[4] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[4]. Post statistics processing start.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[4]. Post statistics processing end.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[4], Wall time: 64440
+[2026-11-19 02:32:52.274] [statistics] [info] sys[4], Comm time: 64440
+[2026-11-19 02:32:52.274] [workload] [info] sys[5] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[5]. Post statistics processing start.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[5]. Post statistics processing end.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[5], Wall time: 64440
+[2026-11-19 02:32:52.274] [statistics] [info] sys[5], Comm time: 64440
+[2026-11-19 02:32:52.274] [workload] [info] sys[6] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[6]. Post statistics processing start.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[6]. Post statistics processing end.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[6], Wall time: 64440
+[2026-11-19 02:32:52.274] [statistics] [info] sys[6], Comm time: 64440
+[2026-11-19 02:32:52.274] [workload] [info] sys[7] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[7]. Post statistics processing start.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[7]. Post statistics processing end.
+[2026-11-19 02:32:52.274] [statistics] [info] sys[7], Wall time: 64440
+[2026-11-19 02:32:52.274] [statistics] [info] sys[7], Comm time: 64440
+[2026-11-19 02:32:52.275] [system] [warning] Exiting
+[2026-11-19 02:32:52.338] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:32:52.338] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:32:52.338] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:32:52.338] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:32:52.347] [workload] [info] sys[0] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:32:52.347] [statistics] [info] sys[0]. Post statistics processing start.
+[2026-11-19 02:32:52.347] [statistics] [info] sys[0]. Post statistics processing end.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[0], Wall time: 59168
+[2026-11-19 02:32:52.348] [statistics] [info] sys[0], Comm time: 59168
+[2026-11-19 02:32:52.348] [workload] [info] sys[1] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[1]. Post statistics processing start.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[1]. Post statistics processing end.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[1], Wall time: 59168
+[2026-11-19 02:32:52.348] [statistics] [info] sys[1], Comm time: 59168
+[2026-11-19 02:32:52.348] [workload] [info] sys[2] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[2]. Post statistics processing start.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[2]. Post statistics processing end.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[2], Wall time: 59168
+[2026-11-19 02:32:52.348] [statistics] [info] sys[2], Comm time: 59168
+[2026-11-19 02:32:52.348] [workload] [info] sys[3] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[3]. Post statistics processing start.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[3]. Post statistics processing end.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[3], Wall time: 59168
+[2026-11-19 02:32:52.348] [statistics] [info] sys[3], Comm time: 59168
+[2026-11-19 02:32:52.348] [workload] [info] sys[4] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[4]. Post statistics processing start.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[4]. Post statistics processing end.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[4], Wall time: 59168
+[2026-11-19 02:32:52.348] [statistics] [info] sys[4], Comm time: 59168
+[2026-11-19 02:32:52.348] [workload] [info] sys[5] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[5]. Post statistics processing start.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[5]. Post statistics processing end.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[5], Wall time: 59168
+[2026-11-19 02:32:52.348] [statistics] [info] sys[5], Comm time: 59168
+[2026-11-19 02:32:52.348] [workload] [info] sys[6] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[6]. Post statistics processing start.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[6]. Post statistics processing end.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[6], Wall time: 59168
+[2026-11-19 02:32:52.348] [statistics] [info] sys[6], Comm time: 59168
+[2026-11-19 02:32:52.348] [workload] [info] sys[7] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[7]. Post statistics processing start.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[7]. Post statistics processing end.
+[2026-11-19 02:32:52.348] [statistics] [info] sys[7], Wall time: 59168
+[2026-11-19 02:32:52.348] [statistics] [info] sys[7], Comm time: 59168
+[2026-11-19 02:32:52.349] [system] [warning] Exiting
+[2026-11-19 02:32:52.407] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:32:52.407] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:32:52.407] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:32:52.407] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:32:52.416] [workload] [info] sys[0] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[0]. Post statistics processing start.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[0]. Post statistics processing end.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[0], Wall time: 9240
+[2026-11-19 02:32:52.417] [statistics] [info] sys[0], Comm time: 9240
+[2026-11-19 02:32:52.417] [workload] [info] sys[1] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[1]. Post statistics processing start.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[1]. Post statistics processing end.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[1], Wall time: 9240
+[2026-11-19 02:32:52.417] [statistics] [info] sys[1], Comm time: 9240
+[2026-11-19 02:32:52.417] [workload] [info] sys[2] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[2]. Post statistics processing start.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[2]. Post statistics processing end.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[2], Wall time: 9240
+[2026-11-19 02:32:52.417] [statistics] [info] sys[2], Comm time: 9240
+[2026-11-19 02:32:52.417] [workload] [info] sys[3] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[3]. Post statistics processing start.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[3]. Post statistics processing end.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[3], Wall time: 9240
+[2026-11-19 02:32:52.417] [statistics] [info] sys[3], Comm time: 9240
+[2026-11-19 02:32:52.417] [workload] [info] sys[4] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[4]. Post statistics processing start.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[4]. Post statistics processing end.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[4], Wall time: 9240
+[2026-11-19 02:32:52.417] [statistics] [info] sys[4], Comm time: 9240
+[2026-11-19 02:32:52.417] [workload] [info] sys[5] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[5]. Post statistics processing start.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[5]. Post statistics processing end.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[5], Wall time: 9240
+[2026-11-19 02:32:52.417] [statistics] [info] sys[5], Comm time: 9240
+[2026-11-19 02:32:52.417] [workload] [info] sys[6] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[6]. Post statistics processing start.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[6]. Post statistics processing end.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[6], Wall time: 9240
+[2026-11-19 02:32:52.417] [statistics] [info] sys[6], Comm time: 9240
+[2026-11-19 02:32:52.417] [workload] [info] sys[7] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[7]. Post statistics processing start.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[7]. Post statistics processing end.
+[2026-11-19 02:32:52.417] [statistics] [info] sys[7], Wall time: 9240
+[2026-11-19 02:32:52.417] [statistics] [info] sys[7], Comm time: 9240
+[2026-11-19 02:32:52.418] [system] [warning] Exiting
+[2026-11-19 02:32:52.475] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 1 total nodes in ring: 4
+[2026-11-19 02:32:52.475] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 4 total nodes in ring: 4
+[2026-11-19 02:32:52.476] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 1 total nodes in ring: 4
+[2026-11-19 02:32:52.476] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 4 total nodes in ring: 4
+[2026-11-19 02:32:52.476] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 1 total nodes in ring: 4
+[2026-11-19 02:32:52.476] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 4 total nodes in ring: 4
+[2026-11-19 02:32:52.476] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 1 total nodes in ring: 4
+[2026-11-19 02:32:52.476] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 4 total nodes in ring: 4
+[2026-11-19 02:32:52.492] [workload] [info] sys[0] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[0]. Post statistics processing start.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[0]. Post statistics processing end.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[0], Wall time: 42510
+[2026-11-19 02:32:52.492] [statistics] [info] sys[0], Comm time: 42510
+[2026-11-19 02:32:52.492] [workload] [info] sys[1] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[1]. Post statistics processing start.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[1]. Post statistics processing end.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[1], Wall time: 42510
+[2026-11-19 02:32:52.492] [statistics] [info] sys[1], Comm time: 42510
+[2026-11-19 02:32:52.492] [workload] [info] sys[2] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[2]. Post statistics processing start.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[2]. Post statistics processing end.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[2], Wall time: 42510
+[2026-11-19 02:32:52.492] [statistics] [info] sys[2], Comm time: 42510
+[2026-11-19 02:32:52.492] [workload] [info] sys[3] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[3]. Post statistics processing start.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[3]. Post statistics processing end.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[3], Wall time: 42510
+[2026-11-19 02:32:52.492] [statistics] [info] sys[3], Comm time: 42510
+[2026-11-19 02:32:52.492] [workload] [info] sys[4] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[4]. Post statistics processing start.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[4]. Post statistics processing end.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[4], Wall time: 42510
+[2026-11-19 02:32:52.492] [statistics] [info] sys[4], Comm time: 42510
+[2026-11-19 02:32:52.492] [workload] [info] sys[5] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[5]. Post statistics processing start.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[5]. Post statistics processing end.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[5], Wall time: 42510
+[2026-11-19 02:32:52.492] [statistics] [info] sys[5], Comm time: 42510
+[2026-11-19 02:32:52.492] [workload] [info] sys[6] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[6]. Post statistics processing start.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[6]. Post statistics processing end.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[6], Wall time: 42510
+[2026-11-19 02:32:52.492] [statistics] [info] sys[6], Comm time: 42510
+[2026-11-19 02:32:52.492] [workload] [info] sys[7] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[7]. Post statistics processing start.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[7]. Post statistics processing end.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[7], Wall time: 42510
+[2026-11-19 02:32:52.492] [statistics] [info] sys[7], Comm time: 42510
+[2026-11-19 02:32:52.492] [workload] [info] sys[8] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[8]. Post statistics processing start.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[8]. Post statistics processing end.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[8], Wall time: 42510
+[2026-11-19 02:32:52.492] [statistics] [info] sys[8], Comm time: 42510
+[2026-11-19 02:32:52.492] [workload] [info] sys[9] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[9]. Post statistics processing start.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[9]. Post statistics processing end.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[9], Wall time: 42510
+[2026-11-19 02:32:52.492] [statistics] [info] sys[9], Comm time: 42510
+[2026-11-19 02:32:52.492] [workload] [info] sys[10] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[10]. Post statistics processing start.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[10]. Post statistics processing end.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[10], Wall time: 42510
+[2026-11-19 02:32:52.492] [statistics] [info] sys[10], Comm time: 42510
+[2026-11-19 02:32:52.492] [workload] [info] sys[11] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[11]. Post statistics processing start.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[11]. Post statistics processing end.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[11], Wall time: 42510
+[2026-11-19 02:32:52.492] [statistics] [info] sys[11], Comm time: 42510
+[2026-11-19 02:32:52.492] [workload] [info] sys[12] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[12]. Post statistics processing start.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[12]. Post statistics processing end.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[12], Wall time: 42510
+[2026-11-19 02:32:52.492] [statistics] [info] sys[12], Comm time: 42510
+[2026-11-19 02:32:52.492] [workload] [info] sys[13] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[13]. Post statistics processing start.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[13]. Post statistics processing end.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[13], Wall time: 42510
+[2026-11-19 02:32:52.492] [statistics] [info] sys[13], Comm time: 42510
+[2026-11-19 02:32:52.492] [workload] [info] sys[14] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[14]. Post statistics processing start.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[14]. Post statistics processing end.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[14], Wall time: 42510
+[2026-11-19 02:32:52.492] [statistics] [info] sys[14], Comm time: 42510
+[2026-11-19 02:32:52.492] [workload] [info] sys[15] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[15]. Post statistics processing start.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[15]. Post statistics processing end.
+[2026-11-19 02:32:52.492] [statistics] [info] sys[15], Wall time: 42510
+[2026-11-19 02:32:52.492] [statistics] [info] sys[15], Comm time: 42510
+[2026-11-19 02:32:52.493] [system] [warning] Exiting
+[2026-11-19 02:45:46.662] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:45:46.663] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:45:46.663] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:45:46.663] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:45:46.676] [workload] [info] sys[0] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:45:46.676] [statistics] [info] sys[0]. Post statistics processing start.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[0]. Post statistics processing end.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[0], Wall time: 64440
+[2026-11-19 02:45:46.677] [statistics] [info] sys[0], Comm time: 64440
+[2026-11-19 02:45:46.677] [workload] [info] sys[1] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[1]. Post statistics processing start.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[1]. Post statistics processing end.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[1], Wall time: 64440
+[2026-11-19 02:45:46.677] [statistics] [info] sys[1], Comm time: 64440
+[2026-11-19 02:45:46.677] [workload] [info] sys[2] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[2]. Post statistics processing start.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[2]. Post statistics processing end.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[2], Wall time: 64440
+[2026-11-19 02:45:46.677] [statistics] [info] sys[2], Comm time: 64440
+[2026-11-19 02:45:46.677] [workload] [info] sys[3] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[3]. Post statistics processing start.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[3]. Post statistics processing end.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[3], Wall time: 64440
+[2026-11-19 02:45:46.677] [statistics] [info] sys[3], Comm time: 64440
+[2026-11-19 02:45:46.677] [workload] [info] sys[4] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[4]. Post statistics processing start.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[4]. Post statistics processing end.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[4], Wall time: 64440
+[2026-11-19 02:45:46.677] [statistics] [info] sys[4], Comm time: 64440
+[2026-11-19 02:45:46.677] [workload] [info] sys[5] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[5]. Post statistics processing start.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[5]. Post statistics processing end.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[5], Wall time: 64440
+[2026-11-19 02:45:46.677] [statistics] [info] sys[5], Comm time: 64440
+[2026-11-19 02:45:46.677] [workload] [info] sys[6] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[6]. Post statistics processing start.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[6]. Post statistics processing end.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[6], Wall time: 64440
+[2026-11-19 02:45:46.677] [statistics] [info] sys[6], Comm time: 64440
+[2026-11-19 02:45:46.677] [workload] [info] sys[7] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[7]. Post statistics processing start.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[7]. Post statistics processing end.
+[2026-11-19 02:45:46.677] [statistics] [info] sys[7], Wall time: 64440
+[2026-11-19 02:45:46.677] [statistics] [info] sys[7], Comm time: 64440
+[2026-11-19 02:45:46.677] [system] [warning] Exiting
+[2026-11-19 02:45:46.739] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:45:46.739] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:45:46.739] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:45:46.739] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:45:46.748] [workload] [info] sys[0] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:45:46.748] [statistics] [info] sys[0]. Post statistics processing start.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[0]. Post statistics processing end.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[0], Wall time: 59168
+[2026-11-19 02:45:46.749] [statistics] [info] sys[0], Comm time: 59168
+[2026-11-19 02:45:46.749] [workload] [info] sys[1] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[1]. Post statistics processing start.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[1]. Post statistics processing end.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[1], Wall time: 59168
+[2026-11-19 02:45:46.749] [statistics] [info] sys[1], Comm time: 59168
+[2026-11-19 02:45:46.749] [workload] [info] sys[2] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[2]. Post statistics processing start.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[2]. Post statistics processing end.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[2], Wall time: 59168
+[2026-11-19 02:45:46.749] [statistics] [info] sys[2], Comm time: 59168
+[2026-11-19 02:45:46.749] [workload] [info] sys[3] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[3]. Post statistics processing start.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[3]. Post statistics processing end.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[3], Wall time: 59168
+[2026-11-19 02:45:46.749] [statistics] [info] sys[3], Comm time: 59168
+[2026-11-19 02:45:46.749] [workload] [info] sys[4] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[4]. Post statistics processing start.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[4]. Post statistics processing end.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[4], Wall time: 59168
+[2026-11-19 02:45:46.749] [statistics] [info] sys[4], Comm time: 59168
+[2026-11-19 02:45:46.749] [workload] [info] sys[5] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[5]. Post statistics processing start.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[5]. Post statistics processing end.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[5], Wall time: 59168
+[2026-11-19 02:45:46.749] [statistics] [info] sys[5], Comm time: 59168
+[2026-11-19 02:45:46.749] [workload] [info] sys[6] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[6]. Post statistics processing start.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[6]. Post statistics processing end.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[6], Wall time: 59168
+[2026-11-19 02:45:46.749] [statistics] [info] sys[6], Comm time: 59168
+[2026-11-19 02:45:46.749] [workload] [info] sys[7] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[7]. Post statistics processing start.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[7]. Post statistics processing end.
+[2026-11-19 02:45:46.749] [statistics] [info] sys[7], Wall time: 59168
+[2026-11-19 02:45:46.749] [statistics] [info] sys[7], Comm time: 59168
+[2026-11-19 02:45:46.750] [system] [warning] Exiting
+[2026-11-19 02:45:46.808] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:45:46.809] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:45:46.809] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:45:46.809] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:45:46.818] [workload] [info] sys[0] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[0]. Post statistics processing start.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[0]. Post statistics processing end.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[0], Wall time: 9240
+[2026-11-19 02:45:46.818] [statistics] [info] sys[0], Comm time: 9240
+[2026-11-19 02:45:46.818] [workload] [info] sys[1] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[1]. Post statistics processing start.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[1]. Post statistics processing end.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[1], Wall time: 9240
+[2026-11-19 02:45:46.818] [statistics] [info] sys[1], Comm time: 9240
+[2026-11-19 02:45:46.818] [workload] [info] sys[2] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[2]. Post statistics processing start.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[2]. Post statistics processing end.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[2], Wall time: 9240
+[2026-11-19 02:45:46.818] [statistics] [info] sys[2], Comm time: 9240
+[2026-11-19 02:45:46.818] [workload] [info] sys[3] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[3]. Post statistics processing start.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[3]. Post statistics processing end.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[3], Wall time: 9240
+[2026-11-19 02:45:46.818] [statistics] [info] sys[3], Comm time: 9240
+[2026-11-19 02:45:46.818] [workload] [info] sys[4] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[4]. Post statistics processing start.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[4]. Post statistics processing end.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[4], Wall time: 9240
+[2026-11-19 02:45:46.818] [statistics] [info] sys[4], Comm time: 9240
+[2026-11-19 02:45:46.818] [workload] [info] sys[5] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[5]. Post statistics processing start.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[5]. Post statistics processing end.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[5], Wall time: 9240
+[2026-11-19 02:45:46.818] [statistics] [info] sys[5], Comm time: 9240
+[2026-11-19 02:45:46.818] [workload] [info] sys[6] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[6]. Post statistics processing start.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[6]. Post statistics processing end.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[6], Wall time: 9240
+[2026-11-19 02:45:46.818] [statistics] [info] sys[6], Comm time: 9240
+[2026-11-19 02:45:46.818] [workload] [info] sys[7] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[7]. Post statistics processing start.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[7]. Post statistics processing end.
+[2026-11-19 02:45:46.818] [statistics] [info] sys[7], Wall time: 9240
+[2026-11-19 02:45:46.818] [statistics] [info] sys[7], Comm time: 9240
+[2026-11-19 02:45:46.819] [system] [warning] Exiting
+[2026-11-19 02:45:46.880] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 1 total nodes in ring: 4
+[2026-11-19 02:45:46.880] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 4 total nodes in ring: 4
+[2026-11-19 02:45:46.880] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 1 total nodes in ring: 4
+[2026-11-19 02:45:46.880] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 4 total nodes in ring: 4
+[2026-11-19 02:45:46.880] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 1 total nodes in ring: 4
+[2026-11-19 02:45:46.880] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 4 total nodes in ring: 4
+[2026-11-19 02:45:46.880] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 1 total nodes in ring: 4
+[2026-11-19 02:45:46.880] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 4 total nodes in ring: 4
+[2026-11-19 02:45:46.896] [workload] [info] sys[0] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:45:46.896] [statistics] [info] sys[0]. Post statistics processing start.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[0]. Post statistics processing end.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[0], Wall time: 42510
+[2026-11-19 02:45:46.897] [statistics] [info] sys[0], Comm time: 42510
+[2026-11-19 02:45:46.897] [workload] [info] sys[1] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[1]. Post statistics processing start.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[1]. Post statistics processing end.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[1], Wall time: 42510
+[2026-11-19 02:45:46.897] [statistics] [info] sys[1], Comm time: 42510
+[2026-11-19 02:45:46.897] [workload] [info] sys[2] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[2]. Post statistics processing start.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[2]. Post statistics processing end.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[2], Wall time: 42510
+[2026-11-19 02:45:46.897] [statistics] [info] sys[2], Comm time: 42510
+[2026-11-19 02:45:46.897] [workload] [info] sys[3] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[3]. Post statistics processing start.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[3]. Post statistics processing end.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[3], Wall time: 42510
+[2026-11-19 02:45:46.897] [statistics] [info] sys[3], Comm time: 42510
+[2026-11-19 02:45:46.897] [workload] [info] sys[4] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[4]. Post statistics processing start.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[4]. Post statistics processing end.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[4], Wall time: 42510
+[2026-11-19 02:45:46.897] [statistics] [info] sys[4], Comm time: 42510
+[2026-11-19 02:45:46.897] [workload] [info] sys[5] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[5]. Post statistics processing start.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[5]. Post statistics processing end.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[5], Wall time: 42510
+[2026-11-19 02:45:46.897] [statistics] [info] sys[5], Comm time: 42510
+[2026-11-19 02:45:46.897] [workload] [info] sys[6] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[6]. Post statistics processing start.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[6]. Post statistics processing end.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[6], Wall time: 42510
+[2026-11-19 02:45:46.897] [statistics] [info] sys[6], Comm time: 42510
+[2026-11-19 02:45:46.897] [workload] [info] sys[7] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[7]. Post statistics processing start.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[7]. Post statistics processing end.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[7], Wall time: 42510
+[2026-11-19 02:45:46.897] [statistics] [info] sys[7], Comm time: 42510
+[2026-11-19 02:45:46.897] [workload] [info] sys[8] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[8]. Post statistics processing start.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[8]. Post statistics processing end.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[8], Wall time: 42510
+[2026-11-19 02:45:46.897] [statistics] [info] sys[8], Comm time: 42510
+[2026-11-19 02:45:46.897] [workload] [info] sys[9] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[9]. Post statistics processing start.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[9]. Post statistics processing end.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[9], Wall time: 42510
+[2026-11-19 02:45:46.897] [statistics] [info] sys[9], Comm time: 42510
+[2026-11-19 02:45:46.897] [workload] [info] sys[10] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[10]. Post statistics processing start.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[10]. Post statistics processing end.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[10], Wall time: 42510
+[2026-11-19 02:45:46.897] [statistics] [info] sys[10], Comm time: 42510
+[2026-11-19 02:45:46.897] [workload] [info] sys[11] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[11]. Post statistics processing start.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[11]. Post statistics processing end.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[11], Wall time: 42510
+[2026-11-19 02:45:46.897] [statistics] [info] sys[11], Comm time: 42510
+[2026-11-19 02:45:46.897] [workload] [info] sys[12] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[12]. Post statistics processing start.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[12]. Post statistics processing end.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[12], Wall time: 42510
+[2026-11-19 02:45:46.897] [statistics] [info] sys[12], Comm time: 42510
+[2026-11-19 02:45:46.897] [workload] [info] sys[13] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[13]. Post statistics processing start.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[13]. Post statistics processing end.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[13], Wall time: 42510
+[2026-11-19 02:45:46.897] [statistics] [info] sys[13], Comm time: 42510
+[2026-11-19 02:45:46.897] [workload] [info] sys[14] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[14]. Post statistics processing start.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[14]. Post statistics processing end.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[14], Wall time: 42510
+[2026-11-19 02:45:46.897] [statistics] [info] sys[14], Comm time: 42510
+[2026-11-19 02:45:46.897] [workload] [info] sys[15] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[15]. Post statistics processing start.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[15]. Post statistics processing end.
+[2026-11-19 02:45:46.897] [statistics] [info] sys[15], Wall time: 42510
+[2026-11-19 02:45:46.897] [statistics] [info] sys[15], Comm time: 42510
+[2026-11-19 02:45:46.897] [system] [warning] Exiting
+[2026-11-19 02:46:25.752] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:46:25.753] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:46:25.753] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:46:25.753] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:46:25.762] [workload] [info] sys[0] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:46:25.762] [statistics] [info] sys[0]. Post statistics processing start.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[0]. Post statistics processing end.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[0], Wall time: 64440
+[2026-11-19 02:46:25.763] [statistics] [info] sys[0], Comm time: 64440
+[2026-11-19 02:46:25.763] [workload] [info] sys[1] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[1]. Post statistics processing start.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[1]. Post statistics processing end.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[1], Wall time: 64440
+[2026-11-19 02:46:25.763] [statistics] [info] sys[1], Comm time: 64440
+[2026-11-19 02:46:25.763] [workload] [info] sys[2] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[2]. Post statistics processing start.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[2]. Post statistics processing end.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[2], Wall time: 64440
+[2026-11-19 02:46:25.763] [statistics] [info] sys[2], Comm time: 64440
+[2026-11-19 02:46:25.763] [workload] [info] sys[3] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[3]. Post statistics processing start.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[3]. Post statistics processing end.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[3], Wall time: 64440
+[2026-11-19 02:46:25.763] [statistics] [info] sys[3], Comm time: 64440
+[2026-11-19 02:46:25.763] [workload] [info] sys[4] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[4]. Post statistics processing start.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[4]. Post statistics processing end.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[4], Wall time: 64440
+[2026-11-19 02:46:25.763] [statistics] [info] sys[4], Comm time: 64440
+[2026-11-19 02:46:25.763] [workload] [info] sys[5] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[5]. Post statistics processing start.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[5]. Post statistics processing end.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[5], Wall time: 64440
+[2026-11-19 02:46:25.763] [statistics] [info] sys[5], Comm time: 64440
+[2026-11-19 02:46:25.763] [workload] [info] sys[6] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[6]. Post statistics processing start.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[6]. Post statistics processing end.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[6], Wall time: 64440
+[2026-11-19 02:46:25.763] [statistics] [info] sys[6], Comm time: 64440
+[2026-11-19 02:46:25.763] [workload] [info] sys[7] finished, 64440 cycles, exposed communication 64440 cycles.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[7]. Post statistics processing start.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[7]. Post statistics processing end.
+[2026-11-19 02:46:25.763] [statistics] [info] sys[7], Wall time: 64440
+[2026-11-19 02:46:25.763] [statistics] [info] sys[7], Comm time: 64440
+[2026-11-19 02:46:25.764] [system] [warning] Exiting
+[2026-11-19 02:46:25.822] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:46:25.823] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:46:25.823] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:46:25.823] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:46:25.832] [workload] [info] sys[0] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[0]. Post statistics processing start.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[0]. Post statistics processing end.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[0], Wall time: 59168
+[2026-11-19 02:46:25.832] [statistics] [info] sys[0], Comm time: 59168
+[2026-11-19 02:46:25.832] [workload] [info] sys[1] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[1]. Post statistics processing start.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[1]. Post statistics processing end.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[1], Wall time: 59168
+[2026-11-19 02:46:25.832] [statistics] [info] sys[1], Comm time: 59168
+[2026-11-19 02:46:25.832] [workload] [info] sys[2] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[2]. Post statistics processing start.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[2]. Post statistics processing end.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[2], Wall time: 59168
+[2026-11-19 02:46:25.832] [statistics] [info] sys[2], Comm time: 59168
+[2026-11-19 02:46:25.832] [workload] [info] sys[3] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[3]. Post statistics processing start.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[3]. Post statistics processing end.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[3], Wall time: 59168
+[2026-11-19 02:46:25.832] [statistics] [info] sys[3], Comm time: 59168
+[2026-11-19 02:46:25.832] [workload] [info] sys[4] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[4]. Post statistics processing start.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[4]. Post statistics processing end.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[4], Wall time: 59168
+[2026-11-19 02:46:25.832] [statistics] [info] sys[4], Comm time: 59168
+[2026-11-19 02:46:25.832] [workload] [info] sys[5] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[5]. Post statistics processing start.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[5]. Post statistics processing end.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[5], Wall time: 59168
+[2026-11-19 02:46:25.832] [statistics] [info] sys[5], Comm time: 59168
+[2026-11-19 02:46:25.832] [workload] [info] sys[6] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[6]. Post statistics processing start.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[6]. Post statistics processing end.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[6], Wall time: 59168
+[2026-11-19 02:46:25.832] [statistics] [info] sys[6], Comm time: 59168
+[2026-11-19 02:46:25.832] [workload] [info] sys[7] finished, 59168 cycles, exposed communication 59168 cycles.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[7]. Post statistics processing start.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[7]. Post statistics processing end.
+[2026-11-19 02:46:25.832] [statistics] [info] sys[7], Wall time: 59168
+[2026-11-19 02:46:25.832] [statistics] [info] sys[7], Comm time: 59168
+[2026-11-19 02:46:25.833] [system] [warning] Exiting
+[2026-11-19 02:46:25.893] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:46:25.894] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:46:25.894] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:46:25.894] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 8 index in ring: 0 offset: 1 total nodes in ring: 8
+[2026-11-19 02:46:25.904] [workload] [info] sys[0] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:46:25.904] [statistics] [info] sys[0]. Post statistics processing start.
+[2026-11-19 02:46:25.904] [statistics] [info] sys[0]. Post statistics processing end.
+[2026-11-19 02:46:25.904] [statistics] [info] sys[0], Wall time: 9240
+[2026-11-19 02:46:25.904] [statistics] [info] sys[0], Comm time: 9240
+[2026-11-19 02:46:25.905] [workload] [info] sys[1] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[1]. Post statistics processing start.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[1]. Post statistics processing end.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[1], Wall time: 9240
+[2026-11-19 02:46:25.905] [statistics] [info] sys[1], Comm time: 9240
+[2026-11-19 02:46:25.905] [workload] [info] sys[2] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[2]. Post statistics processing start.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[2]. Post statistics processing end.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[2], Wall time: 9240
+[2026-11-19 02:46:25.905] [statistics] [info] sys[2], Comm time: 9240
+[2026-11-19 02:46:25.905] [workload] [info] sys[3] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[3]. Post statistics processing start.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[3]. Post statistics processing end.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[3], Wall time: 9240
+[2026-11-19 02:46:25.905] [statistics] [info] sys[3], Comm time: 9240
+[2026-11-19 02:46:25.905] [workload] [info] sys[4] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[4]. Post statistics processing start.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[4]. Post statistics processing end.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[4], Wall time: 9240
+[2026-11-19 02:46:25.905] [statistics] [info] sys[4], Comm time: 9240
+[2026-11-19 02:46:25.905] [workload] [info] sys[5] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[5]. Post statistics processing start.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[5]. Post statistics processing end.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[5], Wall time: 9240
+[2026-11-19 02:46:25.905] [statistics] [info] sys[5], Comm time: 9240
+[2026-11-19 02:46:25.905] [workload] [info] sys[6] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[6]. Post statistics processing start.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[6]. Post statistics processing end.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[6], Wall time: 9240
+[2026-11-19 02:46:25.905] [statistics] [info] sys[6], Comm time: 9240
+[2026-11-19 02:46:25.905] [workload] [info] sys[7] finished, 9240 cycles, exposed communication 9240 cycles.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[7]. Post statistics processing start.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[7]. Post statistics processing end.
+[2026-11-19 02:46:25.905] [statistics] [info] sys[7], Wall time: 9240
+[2026-11-19 02:46:25.905] [statistics] [info] sys[7], Comm time: 9240
+[2026-11-19 02:46:25.906] [system] [warning] Exiting
+[2026-11-19 02:46:25.967] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 1 total nodes in ring: 4
+[2026-11-19 02:46:25.968] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 4 total nodes in ring: 4
+[2026-11-19 02:46:25.968] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 1 total nodes in ring: 4
+[2026-11-19 02:46:25.968] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 4 total nodes in ring: 4
+[2026-11-19 02:46:25.968] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 1 total nodes in ring: 4
+[2026-11-19 02:46:25.968] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 4 total nodes in ring: 4
+[2026-11-19 02:46:25.968] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 1 total nodes in ring: 4
+[2026-11-19 02:46:25.968] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 4 total nodes in ring: 4
+[2026-11-19 02:46:25.979] [workload] [info] sys[0] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[0]. Post statistics processing start.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[0]. Post statistics processing end.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[0], Wall time: 42510
+[2026-11-19 02:46:25.979] [statistics] [info] sys[0], Comm time: 42510
+[2026-11-19 02:46:25.979] [workload] [info] sys[1] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[1]. Post statistics processing start.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[1]. Post statistics processing end.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[1], Wall time: 42510
+[2026-11-19 02:46:25.979] [statistics] [info] sys[1], Comm time: 42510
+[2026-11-19 02:46:25.979] [workload] [info] sys[2] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[2]. Post statistics processing start.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[2]. Post statistics processing end.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[2], Wall time: 42510
+[2026-11-19 02:46:25.979] [statistics] [info] sys[2], Comm time: 42510
+[2026-11-19 02:46:25.979] [workload] [info] sys[3] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[3]. Post statistics processing start.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[3]. Post statistics processing end.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[3], Wall time: 42510
+[2026-11-19 02:46:25.979] [statistics] [info] sys[3], Comm time: 42510
+[2026-11-19 02:46:25.979] [workload] [info] sys[4] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[4]. Post statistics processing start.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[4]. Post statistics processing end.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[4], Wall time: 42510
+[2026-11-19 02:46:25.979] [statistics] [info] sys[4], Comm time: 42510
+[2026-11-19 02:46:25.979] [workload] [info] sys[5] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[5]. Post statistics processing start.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[5]. Post statistics processing end.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[5], Wall time: 42510
+[2026-11-19 02:46:25.979] [statistics] [info] sys[5], Comm time: 42510
+[2026-11-19 02:46:25.979] [workload] [info] sys[6] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[6]. Post statistics processing start.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[6]. Post statistics processing end.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[6], Wall time: 42510
+[2026-11-19 02:46:25.979] [statistics] [info] sys[6], Comm time: 42510
+[2026-11-19 02:46:25.979] [workload] [info] sys[7] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[7]. Post statistics processing start.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[7]. Post statistics processing end.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[7], Wall time: 42510
+[2026-11-19 02:46:25.979] [statistics] [info] sys[7], Comm time: 42510
+[2026-11-19 02:46:25.979] [workload] [info] sys[8] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[8]. Post statistics processing start.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[8]. Post statistics processing end.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[8], Wall time: 42510
+[2026-11-19 02:46:25.979] [statistics] [info] sys[8], Comm time: 42510
+[2026-11-19 02:46:25.979] [workload] [info] sys[9] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[9]. Post statistics processing start.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[9]. Post statistics processing end.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[9], Wall time: 42510
+[2026-11-19 02:46:25.979] [statistics] [info] sys[9], Comm time: 42510
+[2026-11-19 02:46:25.979] [workload] [info] sys[10] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[10]. Post statistics processing start.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[10]. Post statistics processing end.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[10], Wall time: 42510
+[2026-11-19 02:46:25.979] [statistics] [info] sys[10], Comm time: 42510
+[2026-11-19 02:46:25.979] [workload] [info] sys[11] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[11]. Post statistics processing start.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[11]. Post statistics processing end.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[11], Wall time: 42510
+[2026-11-19 02:46:25.979] [statistics] [info] sys[11], Comm time: 42510
+[2026-11-19 02:46:25.979] [workload] [info] sys[12] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[12]. Post statistics processing start.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[12]. Post statistics processing end.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[12], Wall time: 42510
+[2026-11-19 02:46:25.979] [statistics] [info] sys[12], Comm time: 42510
+[2026-11-19 02:46:25.979] [workload] [info] sys[13] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[13]. Post statistics processing start.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[13]. Post statistics processing end.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[13], Wall time: 42510
+[2026-11-19 02:46:25.979] [statistics] [info] sys[13], Comm time: 42510
+[2026-11-19 02:46:25.979] [workload] [info] sys[14] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[14]. Post statistics processing start.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[14]. Post statistics processing end.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[14], Wall time: 42510
+[2026-11-19 02:46:25.979] [statistics] [info] sys[14], Comm time: 42510
+[2026-11-19 02:46:25.979] [workload] [info] sys[15] finished, 42510 cycles, exposed communication 42510 cycles.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[15]. Post statistics processing start.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[15]. Post statistics processing end.
+[2026-11-19 02:46:25.979] [statistics] [info] sys[15], Wall time: 42510
+[2026-11-19 02:46:25.979] [statistics] [info] sys[15], Comm time: 42510
+[2026-11-19 02:46:25.981] [system] [warning] Exiting

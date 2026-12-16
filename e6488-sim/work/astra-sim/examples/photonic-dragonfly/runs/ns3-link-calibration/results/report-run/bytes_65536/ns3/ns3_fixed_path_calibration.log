@@ -1,0 +1,24 @@
+ASTRA-sim + NS3
+There are 2 npus: 1,2,
+[2026-12-05 02:39:40.796] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 1 index in ring: 0 offset: 1 total nodes in ring: 1
+[2026-12-05 02:39:40.799] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 2 index in ring: 0 offset: 1 total nodes in ring: 2
+[2026-12-05 02:39:40.799] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 1 index in ring: 0 offset: 1 total nodes in ring: 1
+[2026-12-05 02:39:40.799] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 2 index in ring: 0 offset: 1 total nodes in ring: 2
+[2026-12-05 02:39:40.799] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 1 index in ring: 0 offset: 1 total nodes in ring: 1
+[2026-12-05 02:39:40.799] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 2 index in ring: 0 offset: 1 total nodes in ring: 2
+[2026-12-05 02:39:40.800] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 1 index in ring: 0 offset: 1 total nodes in ring: 1
+[2026-12-05 02:39:40.800] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 2 index in ring: 0 offset: 1 total nodes in ring: 2
+QP is enabled 
+maxRtt=340 maxBdp=391680
+[2026-12-05 02:39:41.003] [workload] [info] sys[0] finished, 3920 cycles, exposed communication 2920 cycles.
+[2026-12-05 02:39:41.003] [statistics] [info] sys[0]. Post statistics processing start.
+[2026-12-05 02:39:41.004] [statistics] [info] sys[0]. Post statistics processing end.
+[2026-12-05 02:39:41.004] [statistics] [info] sys[0], Wall time: 3920
+[2026-12-05 02:39:41.005] [statistics] [info] sys[0], Comm time: 2920
+[2026-12-05 02:39:41.005] [statistics] [info] sys[0], GPU time: 1000
+[2026-12-05 02:39:41.005] [workload] [info] sys[1] finished, 3920 cycles, exposed communication 2920 cycles.
+[2026-12-05 02:39:41.005] [statistics] [info] sys[1]. Post statistics processing start.
+[2026-12-05 02:39:41.005] [statistics] [info] sys[1]. Post statistics processing end.
+[2026-12-05 02:39:41.005] [statistics] [info] sys[1], Wall time: 3920
+[2026-12-05 02:39:41.005] [statistics] [info] sys[1], Comm time: 2920
+[2026-12-05 02:39:41.005] [statistics] [info] sys[1], GPU time: 1000

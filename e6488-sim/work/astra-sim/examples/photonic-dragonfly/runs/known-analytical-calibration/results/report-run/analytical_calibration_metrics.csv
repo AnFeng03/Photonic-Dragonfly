@@ -1,0 +1,5 @@
+case,reference_cycles,observed_cycles,difference_cycles,error_percent,within_1_percent
+ring_8npus_ring_allreduce,64440,64440,0,0.0,True
+switch_8npus_halvingDoubling,59168,59168,0,0.0,True
+fullyconnected_8npus_direct,9240,9240,0,0.0,True
+ring4_switch4_16npus,42510,42510,0,0.0,True

@@ -1,0 +1,5 @@
+radix,gpus,memory,planes,loss_case,buildable,p,a,h,g,switches_total,per_endpoint_tbps,aggregate_injection_tbps,bisection_tbps,bisection_ratio,worst_switches_crossed,loss_per_switch_db,fixed_link_loss_db,worst_loss_db,worst_margin_db,max_fibers_per_laser,note
+16,1024,64,16,worst,True,5,8,4,28,3584,11.264,12255.23,2297.86,0.375,4,3.45,16.33,30.14,-3.79,0,
+32,1024,64,16,worst,True,8,16,8,9,2304,11.264,12255.23,3604.48,0.5882,4,4.0,16.33,32.34,-5.99,0,
+64,1024,64,16,worst,True,14,28,14,3,1344,11.264,12255.23,4415.49,0.7206,4,4.5,16.33,34.34,-7.99,0,
+128,1024,64,16,worst,True,109,1,18,10,160,11.264,12255.23,563.2,0.0919,2,5.0,16.33,26.34,0.01,1,

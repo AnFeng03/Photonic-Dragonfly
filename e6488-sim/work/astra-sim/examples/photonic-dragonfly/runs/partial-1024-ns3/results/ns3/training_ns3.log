@@ -1,0 +1,11 @@
+ASTRA-sim + NS3
+There are 1024 npus: 64,16,
+[2026-11-19 05:23:42.968] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 64 index in ring: 0 offset: 1 total nodes in ring: 64
+[2026-11-19 05:23:42.971] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 16 index in ring: 0 offset: 64 total nodes in ring: 16
+[2026-11-19 05:23:42.971] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 64 index in ring: 0 offset: 1 total nodes in ring: 64
+[2026-11-19 05:23:42.971] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 16 index in ring: 0 offset: 64 total nodes in ring: 16
+[2026-11-19 05:23:42.971] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 64 index in ring: 0 offset: 1 total nodes in ring: 64
+[2026-11-19 05:23:42.971] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 16 index in ring: 0 offset: 64 total nodes in ring: 16
+[2026-11-19 05:23:42.971] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 64 index in ring: 0 offset: 1 total nodes in ring: 64
+[2026-11-19 05:23:42.971] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 16 index in ring: 0 offset: 64 total nodes in ring: 16
+QP is enabled 

@@ -1,0 +1,5 @@
+Original calibration and requested-shape cases: COMPLETED
+a=2 multi-router cases: COMPLETED
+a=16 maximum-closing-a cases: COMPLETED
+Bandwidth and transceiver-energy sensitivity: COMPLETED
+Cross-run report graphs: COMPLETED

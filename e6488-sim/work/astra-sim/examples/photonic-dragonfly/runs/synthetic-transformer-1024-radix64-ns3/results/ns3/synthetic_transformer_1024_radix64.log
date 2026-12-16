@@ -1,0 +1,11 @@
+ASTRA-sim + NS3
+There are 1024 npus: 32,32,
+[2026-11-23 01:05:29.215] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 32 index in ring: 0 offset: 1 total nodes in ring: 32
+[2026-11-23 01:05:29.218] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 32 index in ring: 0 offset: 32 total nodes in ring: 32
+[2026-11-23 01:05:29.219] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 32 index in ring: 0 offset: 1 total nodes in ring: 32
+[2026-11-23 01:05:29.219] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 32 index in ring: 0 offset: 32 total nodes in ring: 32
+[2026-11-23 01:05:29.219] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 32 index in ring: 0 offset: 1 total nodes in ring: 32
+[2026-11-23 01:05:29.219] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 32 index in ring: 0 offset: 32 total nodes in ring: 32
+[2026-11-23 01:05:29.219] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 32 index in ring: 0 offset: 1 total nodes in ring: 32
+[2026-11-23 01:05:29.219] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 32 index in ring: 0 offset: 32 total nodes in ring: 32
+/work/astra-sim/examples/photonic-dragonfly/run.sh: line 110:   151 Killed                  "$BIN" --workload-configuration="$WORKLOAD" --system-configuration="$SYSTEM" --remote-memory-configuration="$MEM" --network-configuration="$CONFIG_DIR/ns3/network_config.txt" --logical-topology-configuration="$CONFIG_DIR/ns3/logical_topology.json" --comm-group-configuration=empty

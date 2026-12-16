@@ -1,0 +1,104 @@
+{
+  "model": {
+    "inputs": {
+      "gpus": 1024,
+      "memory": 0,
+      "radix": 128,
+      "planes": 16,
+      "loss_case": "worst",
+      "memory_placement": "spread",
+      "objective": "loss",
+      "lines": 22,
+      "line_rate_gbps": 32.0,
+      "fibers_per_laser": 1
+    },
+    "feasible_topology": true,
+    "design": {
+      "p": 64,
+      "a": 1,
+      "h": 15,
+      "g": 16,
+      "ports_used_per_switch": 79,
+      "switches_per_plane": 16,
+      "switches_total": 256,
+      "endpoint_slots": 1024,
+      "benes_cells_per_switch": 832,
+      "benes_cells_total": 212992,
+      "benes_stages_per_switch": 13,
+      "die_mm2_per_switch": 25
+    },
+    "optical": {
+      "fixed_link_loss_db": 16.33,
+      "fixed_link_loss_parts_db": {
+        "comb to fiber": 2.2,
+        "Tx edge coupler in": 0.92,
+        "Tx de-interleaver": 1.0499999999999998,
+        "Tx modulators off-resonance": 0.2,
+        "Tx modulator penalties": 7.29,
+        "Tx interleaver": 1.0499999999999998,
+        "Tx propagation": 0.33,
+        "Tx edge coupler out": 0.92,
+        "Rx edge coupler in": 0.92,
+        "Rx de-interleaver": 1.0499999999999998,
+        "Rx filters off-resonance": 0.2,
+        "Rx filter drop": 0.2
+      },
+      "switch_loss_db": 5.0,
+      "switch_loss_source": "Table II (worst), Fig. 4(c) (median)",
+      "launch_dbm_per_line": 6.989700043360188,
+      "rx_sensitivity_dbm": -19.36,
+      "worst_case_crossings": 2,
+      "worst_case_loss_db": 26.3419,
+      "worst_case_margin_db": 0.007800043360187914,
+      "link_closes_for_all_pairs": true,
+      "max_fibers_per_laser_on_worst_path": 1,
+      "loss_budget_for_switches_db": 10.019700043360189,
+      "max_loss_per_switch_db": 5.009850021680094,
+      "by_pair_class": {
+        "GPU-GPU": {
+          "pairs": 1047552,
+          "crossings_histogram": {
+            "1": 64512,
+            "2": 983040
+          },
+          "worst_crossings": 2,
+          "mean_crossings": 1.93841642228739,
+          "loss_db_min": 21.3314,
+          "loss_db_mean": 26.03333548387097,
+          "loss_db_max": 26.3419,
+          "margin_db_worst": 0.007800043360187914,
+          "fraction_pairs_closing": 1.0
+        }
+      }
+    },
+    "bandwidth": {
+      "fiber_bandwidth_gbps": 704.0,
+      "per_endpoint_gbps": 11264.0,
+      "aggregate_injection_tbps": 11534.336,
+      "gpu_injection_tbps": 11534.336,
+      "memory_injection_tbps": 0.0,
+      "gpu_memory_upper_bound_tbps": 0.0,
+      "bisection_tbps": 720.896,
+      "usable_bisection_tbps": 720.896,
+      "bisection_ratio": 0.125,
+      "bisection_cut": "64 links per plane (global links between the two halves of the groups)",
+      "local_links_per_plane": 0,
+      "global_links_per_plane": 120
+    }
+  },
+  "astra_mapping": {
+    "topology": [
+      "FullyConnected",
+      "FullyConnected"
+    ],
+    "npus_count": [
+      64,
+      16
+    ],
+    "local_bandwidth_gbs_per_npu": 1408.0,
+    "global_bandwidth_gbs_per_npu": 176.0,
+    "local_latency_ns": 20.0,
+    "global_latency_ns": 170.0,
+    "latency_note": "Fiber propagation only; switch and OCS reconfiguration delays are omitted."
+  }
+}

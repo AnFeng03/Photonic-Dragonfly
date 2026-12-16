@@ -1,0 +1,6 @@
+# Generated from optical_dragonfly_sim.py; ASTRA approximation.
+# The modeled worst-case optical link budget closes.
+topology: [ FullyConnected, FullyConnected ]
+npus_count: [ 64, 16 ]
+bandwidth: [ 1152.000, 576.000 ]  # GB/s per NPU
+latency: [ 20.0, 170.0 ]  # ns, fiber propagation only

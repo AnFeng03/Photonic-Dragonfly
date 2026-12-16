@@ -1,0 +1,52 @@
+ASTRA-sim + NS3
+There are 8 npus: 4,2,
+[2026-11-23 01:05:19.604] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 1 total nodes in ring: 4
+[2026-11-23 01:05:19.607] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 2 index in ring: 0 offset: 4 total nodes in ring: 2
+[2026-11-23 01:05:19.607] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 1 total nodes in ring: 4
+[2026-11-23 01:05:19.607] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 2 index in ring: 0 offset: 4 total nodes in ring: 2
+[2026-11-23 01:05:19.607] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 1 total nodes in ring: 4
+[2026-11-23 01:05:19.607] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 2 index in ring: 0 offset: 4 total nodes in ring: 2
+[2026-11-23 01:05:19.607] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 4 index in ring: 0 offset: 1 total nodes in ring: 4
+[2026-11-23 01:05:19.607] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 2 index in ring: 0 offset: 4 total nodes in ring: 2
+QP is enabled 
+maxRtt=340 maxBdp=478720
+[2026-11-23 01:05:20.354] [workload] [info] sys[4] finished, 4502 cycles, exposed communication 4502 cycles.
+[2026-11-23 01:05:20.355] [statistics] [info] sys[4]. Post statistics processing start.
+[2026-11-23 01:05:20.356] [statistics] [info] sys[4]. Post statistics processing end.
+[2026-11-23 01:05:20.356] [statistics] [info] sys[4], Wall time: 4502
+[2026-11-23 01:05:20.356] [statistics] [info] sys[4], Comm time: 4502
+[2026-11-23 01:05:20.356] [workload] [info] sys[0] finished, 4502 cycles, exposed communication 4502 cycles.
+[2026-11-23 01:05:20.356] [statistics] [info] sys[0]. Post statistics processing start.
+[2026-11-23 01:05:20.356] [statistics] [info] sys[0]. Post statistics processing end.
+[2026-11-23 01:05:20.356] [statistics] [info] sys[0], Wall time: 4502
+[2026-11-23 01:05:20.356] [statistics] [info] sys[0], Comm time: 4502
+[2026-11-23 01:05:20.357] [workload] [info] sys[1] finished, 4504 cycles, exposed communication 4504 cycles.
+[2026-11-23 01:05:20.357] [statistics] [info] sys[1]. Post statistics processing start.
+[2026-11-23 01:05:20.357] [statistics] [info] sys[1]. Post statistics processing end.
+[2026-11-23 01:05:20.357] [statistics] [info] sys[1], Wall time: 4504
+[2026-11-23 01:05:20.357] [statistics] [info] sys[1], Comm time: 4504
+[2026-11-23 01:05:20.357] [workload] [info] sys[5] finished, 4504 cycles, exposed communication 4504 cycles.
+[2026-11-23 01:05:20.357] [statistics] [info] sys[5]. Post statistics processing start.
+[2026-11-23 01:05:20.357] [statistics] [info] sys[5]. Post statistics processing end.
+[2026-11-23 01:05:20.357] [statistics] [info] sys[5], Wall time: 4504
+[2026-11-23 01:05:20.357] [statistics] [info] sys[5], Comm time: 4504
+[2026-11-23 01:05:20.362] [workload] [info] sys[3] finished, 4560 cycles, exposed communication 4560 cycles.
+[2026-11-23 01:05:20.362] [statistics] [info] sys[3]. Post statistics processing start.
+[2026-11-23 01:05:20.362] [statistics] [info] sys[3]. Post statistics processing end.
+[2026-11-23 01:05:20.362] [statistics] [info] sys[3], Wall time: 4560
+[2026-11-23 01:05:20.362] [statistics] [info] sys[3], Comm time: 4560
+[2026-11-23 01:05:20.365] [workload] [info] sys[7] finished, 4560 cycles, exposed communication 4560 cycles.
+[2026-11-23 01:05:20.365] [statistics] [info] sys[7]. Post statistics processing start.
+[2026-11-23 01:05:20.365] [statistics] [info] sys[7]. Post statistics processing end.
+[2026-11-23 01:05:20.365] [statistics] [info] sys[7], Wall time: 4560
+[2026-11-23 01:05:20.365] [statistics] [info] sys[7], Comm time: 4560
+[2026-11-23 01:05:20.366] [workload] [info] sys[2] finished, 4603 cycles, exposed communication 4603 cycles.
+[2026-11-23 01:05:20.366] [statistics] [info] sys[2]. Post statistics processing start.
+[2026-11-23 01:05:20.366] [statistics] [info] sys[2]. Post statistics processing end.
+[2026-11-23 01:05:20.366] [statistics] [info] sys[2], Wall time: 4603
+[2026-11-23 01:05:20.366] [statistics] [info] sys[2], Comm time: 4603
+[2026-11-23 01:05:20.366] [workload] [info] sys[6] finished, 4603 cycles, exposed communication 4603 cycles.
+[2026-11-23 01:05:20.366] [statistics] [info] sys[6]. Post statistics processing start.
+[2026-11-23 01:05:20.366] [statistics] [info] sys[6]. Post statistics processing end.
+[2026-11-23 01:05:20.366] [statistics] [info] sys[6], Wall time: 4603
+[2026-11-23 01:05:20.366] [statistics] [info] sys[6], Comm time: 4603

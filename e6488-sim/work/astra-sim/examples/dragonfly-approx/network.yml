@@ -1,0 +1,6 @@
+# ASTRA analytical approximation of the optical Dragonfly, not an exact topology.
+# 1,024 GPUs, 32-port switches and 16 optical planes; p=8, a=16, h=8, g=8.
+topology: [ FullyConnected, Switch ]
+npus_count: [ 128, 8 ]
+bandwidth: [ 1408.0, 797.5 ]  # GB/s per NPU; global value matches modeled bisection
+latency: [ 100.0, 1000.0 ]    # ns; assumed, not measured optical latency
