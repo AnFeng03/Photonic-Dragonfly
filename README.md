@@ -5,7 +5,7 @@ Project partners: Martin Trpceski and Roland Yin
 
 We studied whether optical circuit switches could connect 1,024 GPUs in a Dragonfly network while delivering enough light to each receiver. My contribution was the packet-level evaluation. I used ASTRA-Sim and ns-3 to replay the same synthetic training iteration on photonic and electrical networks, then examined the transfer logs to explain how network performance affected training time.
 
-**Start with the [eight-page paper](work/paper/ending/Dragonfly_IEEE_Updated.pdf).** The [results table](e6488-sim/work/astra-sim/graphs/report_metrics.csv) contains the measurements behind the main comparison. The [runbook](e6488-sim/DRAGONFLY-RUNBOOK.md) gives the commands for reproducing each experiment.
+The [results table](e6488-sim/work/astra-sim/graphs/report_metrics.csv) contains the measurements behind the main comparison. The [runbook](e6488-sim/DRAGONFLY-RUNBOOK.md) gives the commands for reproducing each experiment.
 
 ## Submission checklist
 
