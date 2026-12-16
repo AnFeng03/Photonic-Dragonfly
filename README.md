@@ -11,7 +11,6 @@ The [results table](e6488-sim/work/astra-sim/graphs/report_metrics.csv) contains
 
 | Required item | Where to find it |
 |---|---|
-| Research paper | [Individual IEEE paper, including figures](work/paper/ending/Dragonfly_IEEE_Updated.pdf) |
 | Simulation configurations | [ASTRA-Sim settings](e6488-sim/work/astra-sim/examples/photonic-dragonfly/system.json), [1,024 rank traces](e6488-sim/work/astra-sim/workloads/synthetic_transformer_1024), and the network and topology files for each run below |
 | Simulation scripts | [Prepare photonic cases](e6488-sim/work/astra-sim/examples/photonic-dragonfly/prepare_ns3_case.py), [prepare electrical cases](e6488-sim/work/astra-sim/examples/photonic-dragonfly/prepare_electrical_case.py), [run A](e6488-sim/work/astra-sim/examples/photonic-dragonfly/run_multirouter_suite.sh), [run B](e6488-sim/work/astra-sim/examples/photonic-dragonfly/run_a16_suite.sh) and [full runbook](e6488-sim/DRAGONFLY-RUNBOOK.md) |
 | Analysis scripts | [Check the paper’s timing and traffic calculations](work/paper/analyze_dragonfly.py) and [generate report graphs](e6488-sim/work/astra-sim/examples/photonic-dragonfly/generate_report_graphs.py) |
