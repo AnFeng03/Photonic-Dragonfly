@@ -3,6 +3,8 @@
 **ELEN E6488 · Andy Feng Chen**  
 Project partners: Martin Trpceski and Roland Yin
 
+**[Read the research paper (PDF, 8 pages)](paper/REPORT_Photonic_Dragonfly.pdf)**
+
 We studied whether optical circuit switches could connect 1,024 GPUs in a Dragonfly network while delivering enough light to each receiver. My contribution was the packet-level evaluation. I used ASTRA-Sim and ns-3 to replay the same synthetic training iteration on photonic and electrical networks, then examined the transfer logs to explain how network performance affected training time.
 
 The [results table](e6488-sim/work/astra-sim/graphs/report_metrics.csv) contains the measurements behind the main comparison. The [runbook](e6488-sim/DRAGONFLY-RUNBOOK.md) gives the commands for reproducing each experiment.
@@ -11,6 +13,7 @@ The [results table](e6488-sim/work/astra-sim/graphs/report_metrics.csv) contains
 
 | Required item | Where to find it |
 |---|---|
+| Research paper | [PDF](paper/REPORT_Photonic_Dragonfly.pdf) · [Word document](paper/REPORT_Photonic_Dragonfly.docx) |
 | Simulation configurations | [ASTRA-Sim settings](e6488-sim/work/astra-sim/examples/photonic-dragonfly/system.json), [1,024 rank traces](e6488-sim/work/astra-sim/workloads/synthetic_transformer_1024), and the network and topology files for each run below |
 | Simulation scripts | [Prepare photonic cases](e6488-sim/work/astra-sim/examples/photonic-dragonfly/prepare_ns3_case.py), [prepare electrical cases](e6488-sim/work/astra-sim/examples/photonic-dragonfly/prepare_electrical_case.py), [run A](e6488-sim/work/astra-sim/examples/photonic-dragonfly/run_multirouter_suite.sh), [run B](e6488-sim/work/astra-sim/examples/photonic-dragonfly/run_a16_suite.sh) and [full runbook](e6488-sim/DRAGONFLY-RUNBOOK.md) |
 | Analysis scripts | [Check the paper’s timing and traffic calculations](work/paper/analyze_dragonfly.py) and [generate report graphs](e6488-sim/work/astra-sim/examples/photonic-dragonfly/generate_report_graphs.py) |
